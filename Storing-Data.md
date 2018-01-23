@@ -2,4 +2,6 @@ Data files that are over 100MB, or are proprietary or otherwise private, should 
 
 Files that are kept on the github repository should be saved in the folder inst/extdata, as suggested in the [R manual](https://cran.r-project.org/doc/manuals/R-exts.html#Data-in-packages). In this case, inst stands for "installed files", and extdata stands for "external data". To save a file in R to extdata, use the code 
 
-```R saveRDS(R_object_name, paste0(here::here(), "/inst/extdata/","save_name.rds"))```
+```R 
+saveRDS(R_object_name, paste0(here::here(), "/inst/extdata/","save_name.rds"))
+```
