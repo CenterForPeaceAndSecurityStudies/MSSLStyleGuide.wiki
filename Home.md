@@ -19,6 +19,8 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 ## Datawork
 
+[Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions)
+
 ### General Coding
 
 Underscores "_" not periods "."
@@ -26,12 +28,6 @@ Underscores "_" not periods "."
 ### Data Storage
 
 ### Functions in R
-
-#### Writing Functions
-
-- R functions go in their own individual .r file.
-- The name of the file should be the same as the name of the function
-- [Functions should have documentation using roxygen headers](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation)
 
 #### Calling Functions
 
