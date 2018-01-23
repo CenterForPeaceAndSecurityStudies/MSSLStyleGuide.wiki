@@ -6,4 +6,4 @@ Files that are kept on the github repository should be saved in the folder inst/
 saveRDS(R_object_name, paste0(here::here(), "/inst/extdata/","save_name.rds"))
 ```
 
-Note that ```saveRDS()``` is used instead of ```save()``` because it makes loading easier.
+Note that ```{R} saveRDS()``` is used instead of ```save()``` because it makes loading easier.
