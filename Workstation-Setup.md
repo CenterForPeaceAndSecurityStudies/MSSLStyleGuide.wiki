@@ -1,4 +1,4 @@
-To collaborate on a MSSL project you need to set-up Github, Dropbox, R (and RStudio), and Latex. This guide walks through installing and setting up these tools. If you are setting up on Linux (Ubuntu specifically), use [U1_Ubuntu_Installations](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/U1_Ubuntu_Installations.nb.html).
+To collaborate on a MSSL project you need to set-up Github, Dropbox, R (and RStudio), and Latex. This guide walks through installing and setting up these tools. If you are setting up on Linux (Ubuntu specifically), use [U1_Ubuntu_Installations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Ubuntu-Installation).
 
 
 # Git and Github
@@ -15,7 +15,7 @@ MSSL uses [Dropbox](https://www.dropbox.com) to share large and proprietary data
 
 In the Dropbox folder, create a folder titled "github_private". This folder is where you will keep projects to make edits and then push to the cloud. 
 
-MSSL has a shared dropbox folder called "MSSL". This folder is mainly for data files that are proprietary or too big for github. Since this can get big, MSSL has business account named "rex". You can connect your personal dropbox account to "rex"; the two accounts will remain seperate but you will be able to access both of them on all your devices.
+MSSL has a shared dropbox folder called "MSSL". This folder is mainly for data files that are proprietary or too big for github. Since this can get big, MSSL has business account named "rex". You can connect your personal dropbox account to "rex"; the two accounts will remain separate but you will be able to access both of them on all your devices.
 
 For undergrads, MSSL will create a project specific folder in the team folder ("MSSL_team") and only share that. 
 
@@ -30,7 +30,7 @@ Note that "github_private"" will initially be empty until you join specific proj
 
 # R and RStudio
 
-[R](https://www.r-project.org/) is a language and environment for statistical computing and graphcis. It is freely available, very flexible, and make pretty plots. [Download R from the UCLA mirror](http://cran.stat.ucla.edu/) for your operating system and install it.
+[R](https://www.r-project.org/) is a language and environment for statistical computing and graphics. It is freely available, very flexible, and make pretty plots. [Download R from the UCLA mirror](http://cran.stat.ucla.edu/) for your operating system and install it.
 
 [RStudio](https://www.rstudio.com/) is a workspace that sits on top of R and makes it easier to edit code, plot data, and share your work. When working in R you will actually open RStudio application instead of the R application. [Download the installer of the free open source version](https://www.rstudio.com/products/rstudio/download/) for your operating system and install it. 
 
@@ -46,4 +46,4 @@ To be added.
 
 # Joining a project
 
-Now that your workstation is ready, you can move on to [project setup](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/Project_Setup.nb.html).
+Now that your workstation is ready, you can move on to [project setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup).
