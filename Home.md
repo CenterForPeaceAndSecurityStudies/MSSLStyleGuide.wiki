@@ -10,11 +10,11 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 ## Setup
 
-[01_Workstation_Setup](https://github.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/wiki/Workstation-Setup) - How to install and setup the software that you will use
+[Workstation Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup) - How to install and setup the software that you will use
 
-[02_Project_Setup](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/02_Project_Setup.nb.html) - How to get started on a specific project
+[Project Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - How to get started on a specific project
 
-[03_Setup_For_Writing](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/03_Setup_For_Writing.nb.html) - Alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
+[Setup for Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - Alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
 
 
 ## Datawork
@@ -31,7 +31,7 @@ Underscores "_" not periods "."
 
 - R functions go in their own individual .r file.
 - The name of the file should be the same as the name of the function
-- [Functions should have documentation using roxygen headers](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/Function_Documentation.nb.html)
+- [Functions should have documentation using roxygen headers](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation)
 
 #### Calling Functions
 
@@ -52,9 +52,3 @@ select File -> New File -> R Notebook
 ### R-Markdown
 
 Each R-Markdown should be self-contained with unique outputs 
-
-## Writing
-
-[TBD_Syncing_Edits](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/TBD_Syncing_Edits.nb.html) - How to write and sync edits
-
-
