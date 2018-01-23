@@ -6,16 +6,15 @@
 
 ### fromscratch
 
-For long functions that create and output a dataframe, it may make sense to give it the parameter "fromscratch" to give the option of loading the most recent output from this function. 
+For long functions that create and output a dataframe, it may make sense to give it the parameter "fromscratch" to give the option of loading the most recent output from this function. This code will likely look like this:
 
 ```R
-  if(fromscratch){
-...loading code...
-    saveRDS(mssl_genealogies_polities,
-            paste0(here::here(), #Switching to the here package instead of getwd()
-                   "/inst/extdata/","mssl_genealogies_polities.rds"))
+if(fromscratch){
+  #### ...loading code...
+  saveRDS(df_name,
+    paste0(here::here(), "/inst/extdata/","save_name.rds"))
 } else {
-    mssl_genealogies_polities <- readRDS(system.file("extdata", "mssl_genealogies_polities.rds", package = "NamedEntities"))
-  }
+  df_name <- readRDS(system.file("extdata", "save_name.rds", package = "package_name"))
+}
+#### ...doing stuff code...
 ```
-...doing stuff code...
