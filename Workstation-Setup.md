@@ -1,4 +1,4 @@
-To collaborate on a MSSL project you need to set-up Github, Dropbox, R (and RStudio), and Latex. This guide walks through installing and setting up these tools. If you are setting up on Linux (Ubuntu specifically), use [U1_Ubuntu_Installations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Ubuntu-Installation).
+To collaborate on a MSSL project you need to set-up Github, Dropbox, R (and RStudio), and Latex. This guide walks through installing and setting up these tools. If you are setting up on Linux (Ubuntu specifically), use the [Ubuntu Installation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Ubuntu-Installation) guide.
 
 
 # Git and Github
