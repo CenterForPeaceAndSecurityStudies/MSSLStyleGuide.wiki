@@ -25,6 +25,8 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 Underscores "_" not periods "."
 
+Check out styler package
+
 ### Data Storage
 
 ### Functions in R
