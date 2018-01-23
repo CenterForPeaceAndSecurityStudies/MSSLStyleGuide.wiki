@@ -21,13 +21,15 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 [Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions)
 
+[Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Storing-Data)
+
+[Loading Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-Data)
+
 ### General Coding
 
 Underscores "_" not periods "."
 
 Check out styler package
-
-### Data Storage
 
 ### Functions in R
 
