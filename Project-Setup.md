@@ -123,4 +123,16 @@ dir.create(file.path(paste0(getwd(),"/paper"), "figures"))
 
 
 
+EDITS:
 
+create project with new project command, point it to github
+
+open the project, run codes including:
+
+create_package(getwd())
+
+say you do not want to overwrite
+
+run rest of code, go ahead and overwrite
+
+for one command you may have to open DESCRIPTION to prove its real. 
