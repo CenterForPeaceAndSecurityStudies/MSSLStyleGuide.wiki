@@ -24,11 +24,7 @@ To link to a notebook:
 [00_displayed_text](Link)
 ```
 
-The link will take the format:
-
-```
-https://NAME_OF_OWNER_OR_ORG.github.io/NAME_OF_REPO/NAME_OF_NOTEBOOK.nb.html
-```
+The link should be written as https://NAME_OF_OWNER_OR_ORG.github.io/NAME_OF_REPO/NAME_OF_NOTEBOOK.nb.html
 
 For example: 
 ```
