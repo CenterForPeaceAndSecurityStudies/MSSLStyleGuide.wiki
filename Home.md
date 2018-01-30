@@ -7,6 +7,17 @@ Research projects at the cPASS Machine-Learning for Social Science Lab (MSSL) ar
 
 This Github repository titled MSSLStyleGuide documents this system as it develops and guides new users in setting up a work station, joining a project, and developing and documenting content.
 
+## Documentation
+
+Documentation for MSSL projects should be kept in one of four places:
+
+    [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
+    
+    [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - Anything that needs action, including data coding, code writing, analysis, paper writing, and admin
+    
+    [RNotebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis
+
+    [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data
 
 ## Setup
 
