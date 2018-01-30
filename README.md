@@ -1,4 +1,4 @@
-Header code for README.Rmd:
+Header code for README.Rmd, dropping that final period.
 
 
 ```{r}
