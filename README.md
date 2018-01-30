@@ -1,20 +1,20 @@
 Header code for README.Rmd:
 
-```R
----
-output: github_document
----
-<!-- README.md is generated from README.Rmd. Please edit that file -->
 
-```{r, echo = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>",
-  fig.path = "README-"
-)
-\``` 
+> ---
+> output: github_document
+> ---
+> <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-```
+> ```{r, echo = FALSE}
+> knitr::opts_chunk$set(
+>   collapse = TRUE,
+>   comment = "#>",
+>   fig.path = "README-"
+> )
+> ``` 
+
+
 
 To link to a notebook:
 
