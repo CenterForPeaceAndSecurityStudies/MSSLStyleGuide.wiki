@@ -14,7 +14,7 @@ knitr::opts_chunk$set(
   fig.path = "README-"
 )
 &#96
-```. 
+\`\`\` 
 ```
 
 
