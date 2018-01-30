@@ -1,6 +1,6 @@
 Header code for README.Rmd:
 
-```{r comment=$}
+```{r comment='$'}
 $
 $---
 $output: github_document
