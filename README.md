@@ -1,20 +1,20 @@
 Header code for README.Rmd:
 
-```R comment='$'
-$
-$---
-$output: github_document
-$---
-$<!-- README.md is generated from README.Rmd. Please edit that file -->
-$
-$```{r, echo = FALSE}
-$knitr::opts_chunk$set(
-$  collapse = TRUE,
-$  comment = "#>",
-$  fig.path = "README-"
-$)
-$``` 
-$
+```raw
+
+---
+output: github_document
+---
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+```{r, echo = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = "README-"
+)
+``` 
+
 ```
 
 
