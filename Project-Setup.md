@@ -32,7 +32,9 @@ If you are setting up the package for the first time, you can use the package **
 
 2. Open RStudio and create a project directory [as described above](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup#create-a-project-directory).
 
-3. With the project open in RStudio, run the following. On the last command you will be asked if you want to overwrite the existing package; answer no. 
+3. With the project open in RStudio, run the following. 
+
+**On the last command you will be asked if you want to overwrite the existing package; answer no. **
 
 ```{r}
 install.packages("devtools")
@@ -41,7 +43,9 @@ library(usethis)
 create_package(getwd())
 ```
 
-4. Run the rest of this code. If it asks if you want to overwrite, you can say yes. Note that one command may say that it cannot find the file DESCRIPTION. If you open DESCRIPTION from RStudio, that line should then work.
+4. Run the rest of this code. If it asks if you want to overwrite, you can say yes. 
+
+Note that one command may say that it cannot find the file DESCRIPTION. If you open DESCRIPTION from RStudio, that line should then work.
 
 ```{r}
 devtools::install_github("r-lib/callr")
