@@ -1,7 +1,7 @@
 Header code for README.Rmd, dropping that final period.
 
 
-```{r}
+````{r}
 ---
 output: github_document
 ---
@@ -13,9 +13,8 @@ knitr::opts_chunk$set(
   comment = "#>",
   fig.path = "README-"
 )
-`` ``` ``
 ```
-
+````
 
 
 
