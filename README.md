@@ -1,8 +1,8 @@
 Header code for README.Rmd:
 
-```raw
 
----
+
+---{r}
 output: github_document
 ---
 <!-- README.md is generated from README.Rmd. Please edit that file -->
@@ -13,8 +13,7 @@ knitr::opts_chunk$set(
   comment = "#>",
   fig.path = "README-"
 )
-``` 
-
+```. 
 ```
 
 
