@@ -24,7 +24,7 @@ If you are setting up the package for the first time, you can use the package **
 
 3. With the project open in RStudio, run the following. 
 
-**On the last command you will be asked if you want to overwrite the existing package; answer no.**
+**4. On the last command you will be asked if you want to overwrite the existing package; answer no.**
 
 ```{r}
 install.packages("devtools")
