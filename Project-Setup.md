@@ -22,9 +22,7 @@ If you are setting up the package for the first time, you can use the package **
 
 2. Open RStudio and create a project directory [as described above](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup#create-a-project-directory).
 
-3. With the project open in RStudio, run the following. 
-
-**4. On the last command you will be asked if you want to overwrite the existing package; answer no.**
+3. With the project open in RStudio, run the following. **On the last command you will be asked if you want to overwrite the existing package; answer no.**
 
 ```{r}
 install.packages("devtools")
