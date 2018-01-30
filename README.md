@@ -25,9 +25,8 @@ The link will take the format:
 
 ```R
 https://CenterForPeaceAndSecurityStudies.github.io/NAME_OF_REPO/NAME_OF_NOTEBOOK.nb.html
-
-
 ```
+
 For example: 
 ```R
 [01_geochron_shapefiles](https://CenterForPeaceAndSecurityStudies.github.io/NamedEntities/01_geochron_shapefiles.nb.html)
