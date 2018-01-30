@@ -1,6 +1,6 @@
 Header code for README.Rmd:
 
-```{r comment='$'}
+```R comment='$'
 $
 $---
 $output: github_document
@@ -22,7 +22,7 @@ $
 
 To link to a notebook:
 
-```R
+```r
 [00_displayed_text](Link)
 ```
 
