@@ -24,7 +24,7 @@ To link to a notebook:
 The link will take the format:
 
 ```R
-https://CenterForPeaceAndSecurityStudies.github.io/NAME_OF_REPO/NAME_OF_NOTEBOOK.nb.html
+https://NAME_OF_OWNERorORG.github.io/NAME_OF_REPO/NAME_OF_NOTEBOOK.nb.html
 ```
 
 For example: 
