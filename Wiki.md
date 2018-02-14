@@ -4,6 +4,6 @@ To add a new page, select new page and enter a title. That pages address will be
 https://github.com/CenterForPeaceAndSecurityStudies/REPONAME/wiki/TITLE. Spaces in the title are replaced with dashes in the web address.
 
 Github wiki's default edit mode is RMarkdown, so you can use one of the RMarkdown cheatsheets:  
-[RStudio PDF](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
-[Adam P's guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[RStudio PDF](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)  
+[Adam P's guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 
