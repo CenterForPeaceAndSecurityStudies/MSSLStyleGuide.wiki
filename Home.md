@@ -62,4 +62,4 @@ select File -> New File -> R Notebook
 Each R-Markdown should be self-contained with unique outputs 
 
 ## Paper Writing
-MSSL prefers the document processor [Lyx](https://www.lyx.org/) a sort of Word for Latex. The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses work flow, templates, and best practices. 
+MSSL prefers the document processor [Lyx](https://www.lyx.org/), a sort of Word for Latex. The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses work flow, templates, and best practices. 
