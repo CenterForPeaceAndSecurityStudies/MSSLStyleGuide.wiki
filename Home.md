@@ -62,4 +62,4 @@ select File -> New File -> R Notebook
 Each R-Markdown should be self-contained with unique outputs 
 
 ## Paper Writing
-
+* [Lyx](https://www.lyx.org/) document processor, a sort of Word for Latex.
