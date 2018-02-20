@@ -60,3 +60,6 @@ select File -> New File -> R Notebook
 ### R-Markdown
 
 Each R-Markdown should be self-contained with unique outputs 
+
+## Paper Writing
+
