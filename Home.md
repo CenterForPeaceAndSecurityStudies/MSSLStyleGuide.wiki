@@ -62,4 +62,7 @@ select File -> New File -> R Notebook
 Each R-Markdown should be self-contained with unique outputs 
 
 ## Paper Writing
-MSSL prefers the document processor [Lyx](https://www.lyx.org/), a sort of Word for Latex. The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses work flow, templates, and best practices. 
+
+Writing will be kept as a TeX file. 
+
+MSSL staff prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for Latex. The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses work flow, templates, and best practices. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
