@@ -4,6 +4,8 @@ MSSL papers will be kept as .TeX documents.
 
 MSSL prefers [Lyx](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx](http://minnie.tuhs.org/Seminars/Bond/LyX_Thesis/bondlyxtalk.pdf)?
 
+[Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
+
 ### Import .tex
 To open a .tex file in Lyx, use File -> Import -> Latex(Plain)
 
