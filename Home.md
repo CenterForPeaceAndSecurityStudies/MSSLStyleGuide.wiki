@@ -46,7 +46,7 @@ Check out styler package
 - [Calling functions from other packages](http://kbroman.org/pkg_primer/pages/depends.html)
 - As a lab, we'll be using the :: operator every single time we call a function from an external package, e.g. glue::glue, plyr::dplyr
 
-### Packages
+#### Packages
 
 - All calls to external packages should made on the Imports and Suggests lines in the DESCRIPTION file. Any calls to library() in the analysis should be commented out.
 - [Packrat](https://rstudio.github.io/packrat/)
@@ -60,6 +60,10 @@ select File -> New File -> R Notebook
 ### R-Markdown
 
 Each R-Markdown should be self-contained with unique outputs 
+
+### [Plots](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots)
+
+### Tables
 
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
 
