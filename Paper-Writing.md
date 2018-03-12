@@ -6,6 +6,8 @@ MSSL prefers [Lyx](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx
 
 [Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
 
+[Updating Lyx](https://wiki.lyx.org/LyX/LyXOnUbuntu#toc3)
+
 ### Import .tex
 To open a .tex file in Lyx, use File -> Import -> Latex(Plain)
 
