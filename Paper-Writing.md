@@ -6,7 +6,7 @@ MSSL prefers [Lyx](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx
 
 [Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
 
-[Installing Lyx on Windows](https://sourceforge.net/projects/lyxwininstaller/)
+If the default LyX installers for Windows, use the [mirror](http://ftp.ntua.gr/pub/X11/LyX/bin/) they link to.
 
 [Updating Lyx on Ubuntu](https://wiki.lyx.org/LyX/LyXOnUbuntu#toc3)
 
