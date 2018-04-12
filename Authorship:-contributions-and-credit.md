@@ -21,6 +21,12 @@ Other universities have written authorship standards to consider. [Yale Universi
 
 ### [First among equals? Recommendations and guidelines for deciding who gets authorship credit.](http://blogs.lse.ac.uk/impactofsocialsciences/2015/06/18/first-among-equals-guidelines-authorship-credit/) (London School of Economics blog 2015)
 
+The tool reviewed guidelines from other academic associations and came out with the following guidelines:
+1. Don’t leave decisions about authorship until the paper has already been written! Start discussions early on in the research project, and make sure everyone is included
+2. Find a way to make the decision-making process transparent – e.g. by keeping a ‘log’ of each person’s contribution to the research and the writing
+3. Agree as a group what constitutes a ‘significant’ contribution worthy of authorship, and how different types of contribution are (more or less) valued
+4. For large projects, what constitutes ‘fair’ allocation of authorship needs to be considered at the project (and possibly research group) level – not just on a paper by paper basis.
+5. Have an agreed for procedure for what to do if disputes do arise, and make sure junior researchers feel able to discuss their concerns with another senior researcher (outside of the project, if need be)
 
 
 ### [Let's Clarify Authorship on Scientific Papers](https://www.chronicle.com/article/Lets-Clarify-Authorship-on/148287) (Chronicle of Higer Education 2014)
