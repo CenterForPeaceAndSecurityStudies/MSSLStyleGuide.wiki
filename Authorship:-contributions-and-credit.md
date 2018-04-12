@@ -11,7 +11,7 @@ There are many articles that discuss the pitfalls of coauthorship, but few with 
 ### [Conventions of Scientific Authorship](http://www.sciencemag.org/careers/2010/04/conventions-scientific-authorship) (Science 2010)
 
 > The shift toward a more explicit listing of authorial roles seems likely to continue, but the situation may never completely clarify. Authorship conventions may forever remain specific to the ecologies of particular disciplines, Biagioli says. Schekman adds that journals may never standardize authorship conventions. New entrants to the world of research likely will continue to grapple with the ambiguities of the current system, negotiating for an appropriate spot on the author list.
-
+> 
 > "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
 
 
