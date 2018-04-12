@@ -6,6 +6,14 @@ MSSL believes that anyone that contributes to a paper should get credit, and tha
 
 # Field Conventions
 
+There are many articles that discuss the pitfalls of coauthorship, but few with explicit recommendations. 
+
+### [Conventions of Scientific Authorship](http://www.sciencemag.org/careers/2010/04/conventions-scientific-authorship) (Science 2010)
+
+> The shift toward a more explicit listing of authorial roles seems likely to continue, but the situation may never completely clarify. Authorship conventions may forever remain specific to the ecologies of particular disciplines, Biagioli says. Schekman adds that journals may never standardize authorship conventions. New entrants to the world of research likely will continue to grapple with the ambiguities of the current system, negotiating for an appropriate spot on the author list.
+> "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
+
+
 # Institutional Requirements
 As of early 2018, it does not appear that the University of California system or the Center for Peace and Security Studies have specific guidelines regarding authorship. [UCSD's website on Research Integrity](https://blink.ucsd.edu/research/policies-compliance-ethics/ethics/index.html) recommends the following:
 > Concerns or disputes that do not meet the level of research misconduct should be resolved within the appropriate research group, division or department. These may include, but are not limited to authorship or attribution of credit, access to, use of or interpretations of data, differences of opinion, or honest error.
