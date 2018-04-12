@@ -1,12 +1,37 @@
+![via PhDComics](http://phdcomics.com/comics/archive/phd031305s.gif)
+
 In the publish or perish of academia, authorship can become a fraught and contentious issue. This page discusses institutional recommendations and best practices across several fields.
 
 # MSSL's guidelines
 
 MSSL believes that anyone that contributes to a paper should get credit, and that credit should be as transparent as possible.
 
-# Field Conventions
 
-There are many articles that discuss the pitfalls of coauthorship, but few with explicit recommendations. 
+
+# Institutional Requirements
+
+As of early 2018, it does not appear that the University of California system or the Center for Peace and Security Studies have specific guidelines regarding authorship. [UCSD's website on Research Integrity](https://blink.ucsd.edu/research/policies-compliance-ethics/ethics/index.html) recommends the following:
+> Concerns or disputes that do not meet the level of research misconduct should be resolved within the appropriate research group, division or department. These may include, but are not limited to authorship or attribution of credit, access to, use of or interpretations of data, differences of opinion, or honest error.
+
+Other universities have written authorship standards to consider. [Yale University's Guidance of Authorship](https://provost.yale.edu/policies/academic-integrity/guidance-authorship-scholarly-or-scientific-publications) says all co-authors should be involved in (1) planning and contributing to some component which led to the paper, (2) writitng a draft of or revising the article, and (3) final approval of the version to be published.
+
+
+
+# Additional Resources
+
+### [First among equals? Recommendations and guidelines for deciding who gets authorship credit.](http://blogs.lse.ac.uk/impactofsocialsciences/2015/06/18/first-among-equals-guidelines-authorship-credit/) (London School of Economics blog 2015)
+
+
+
+### [Let's Clarify Authorship on Scientific Papers](https://www.chronicle.com/article/Lets-Clarify-Authorship-on/148287) (Chronicle of Higer Education 2014)
+
+This article points to the [International Committee of Medical Journal Editors](http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) and their criteria of authorship:
+1. Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work; AND
+2. Drafting the work or revising it critically for important intellectual content; AND
+3. Final approval of the version to be published; AND
+4. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. 
+
+It also recommends the [digital taxonomy work in Nature](https://www.nature.com/news/publishing-credit-where-credit-is-due-1.15033) by Brand, Allen, Altman, Hlava, and Scott, that was later published in [Learned Publishing](http://openscholar.mit.edu/sites/default/files/dept/files/lpub28-2_151-155.pdf)
 
 ### [Conventions of Scientific Authorship](http://www.sciencemag.org/careers/2010/04/conventions-scientific-authorship) (Science 2010)
 
@@ -14,16 +39,3 @@ There are many articles that discuss the pitfalls of coauthorship, but few with 
 > 
 > "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
 
-### [Let's Clarify Authorship on Scientific Papers](https://www.chronicle.com/article/Lets-Clarify-Authorship-on/148287) (Chronicle of Higer Education 2014)
-
-Points to the [International Committee of Medical Journal Editors](http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) and their criteria of authorship:
-1. Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work; AND
-2. Drafting the work or revising it critically for important intellectual content; AND
-3. Final approval of the version to be published; AND
-4. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. 
-
-# Institutional Requirements
-As of early 2018, it does not appear that the University of California system or the Center for Peace and Security Studies have specific guidelines regarding authorship. [UCSD's website on Research Integrity](https://blink.ucsd.edu/research/policies-compliance-ethics/ethics/index.html) recommends the following:
-> Concerns or disputes that do not meet the level of research misconduct should be resolved within the appropriate research group, division or department. These may include, but are not limited to authorship or attribution of credit, access to, use of or interpretations of data, differences of opinion, or honest error.
-
-Other universities have written authorship standards to consider. [Yale University's Guidance of Authorship](https://provost.yale.edu/policies/academic-integrity/guidance-authorship-scholarly-or-scientific-publications) says all co-authors should be involved in (1) planning and contributing to some component which led to the paper, (2) writitng a draft of or revising the article, and (3) final approval of the version to be published.
