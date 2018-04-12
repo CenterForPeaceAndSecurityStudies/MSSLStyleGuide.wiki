@@ -21,7 +21,9 @@ the View button will show you a pdf of your document, but it will not save it. T
 
 If you will be using Lyx alot, you may want to add a button to save the pdf to your toolbar. To do that, you must change the stdtoolbars.inc file as described [here](http://blog.liyunchen.com/add-shortcut-for-export-pdfpdflatex-on-lyxs-toolbar/). You may have to [give yourself file permission](https://stackoverflow.com/questions/23251963/how-do-i-change-file-permissions-in-ubuntu) first to edit the document. In Ubuntu this can be done from the command line as
 
-```{r} sudo chmod -R o+rw /usr/share/lyx2.3pre/ui/stdtoolbars.inc ```
+```{r eval=false} 
+sudo chmod -R o+rw /usr/share/lyx2.3pre/ui/stdtoolbars.inc 
+```
 
 
 
