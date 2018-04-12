@@ -45,3 +45,26 @@ It also recommends the [digital taxonomy work in Nature](https://www.nature.com/
 > 
 > "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
 
+### To consider:
+
+https://www.nature.com/nature/journal/v489/n7417/full/nj7417-591a.html
+
+https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/whos-on-first-listing-authors-by-relative-contribution-trumps-the-alphabet/CDB2F9B4AB95622A3A7046AF2A11131E
+
+https://www.the-scientist.com/?articles.view/articleNo/49233/title/Coming-to-Grips-with-Coauthor-Responsibility/
+
+http://news.aag.org/2014/02/the-challenge-of-giving-credit-where-credit-is-due-whos-on-first/
+
+https://link.springer.com/article/10.1007/S11948-013-9454-3
+
+http://ccnmtl.columbia.edu/projects/rcr/rcr_authorship/winResources.html
+
+https://onlinelibrary.wiley.com/doi/epdf/10.1087/20150211
+
+http://www.pnas.org/content/115/11/2557.short
+
+https://orcid.org/
+
+http://docs.casrai.org/CRediT
+
+https://www.sciencedirect.com/science/article/pii/S174391911731498X
