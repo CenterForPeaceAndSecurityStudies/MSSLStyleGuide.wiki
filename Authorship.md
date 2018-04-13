@@ -110,4 +110,6 @@ These authors jointly supervised this work: Patrick Wincker, Gianni Liti, Joseph
 
 ### CRediT example 2:
 
+From [Basal Cell Carcinoma Preferentially Arises from Stem Cells within Hair Follicle and Mechanosensory Niches](http://www.cell.com/cell-stem-cell/fulltext/S1934-5909(15)00062-4)
+
 Conceptualization, S.C.P. and S.Y.W.; Methodology, A.B., S.C.P., and S.Y.W.; Investigation, M.E., A.N.V., N.A.V., S.C.P., and S.Y.W.; Writing – Original Draft, S.C.P. and S.Y.W.; Writing – Review & Editing, S.C.P. and S.Y.W.; Funding Acquisition, S.C.P. and S.Y.W.; Resources, M.E.V and C.K.B.; Supervision, A.B., N.L.W., and A.A.D.
