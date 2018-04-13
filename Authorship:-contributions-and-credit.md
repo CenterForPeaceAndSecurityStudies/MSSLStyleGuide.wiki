@@ -4,7 +4,29 @@ In the publish or perish of academia, authorship can become a fraught and conten
 
 # MSSL's guidelines
 
-MSSL believes that anyone that contributes to a paper should get credit, and that credit should be as transparent as possible.
+MSSL believes that anyone that contributes to a paper should get credit, and that credit should be as transparent as possible. To accomplish this, MSSL has adopted the recommendations of the National Academy of Science, which have already been adopted by Nature and [other journals](http://www.nasonline.org/about-nas/Transparency_Author_Contributions.html). The full recommendations are listed in a later section and are summarized as follows:
+
+* Each author is expected to make a substantial contribution to the work, and anyone who has made a substantial contribution shall be listed as an author.
+* Each author shall approve of any submitted version of the work.
+* Each author shall be personally accountable for their contribution and shall resolve any questions of accuracy or integrity of any other part of the work.
+* The corresponding author shall ensure that all authors approve of a submitted work, receive any correspondence with editors, and verify that the work meets transparency and replicability standards.
+* Author contributions shall follow the CRediT taxonomy.
+* Authors are recommended to have (ORCID identifiers)[https://orcid.org/] to include in the work.
+
+
+
+# National Academy of Science Recommendations, full quotes
+
+As laid out in [Transparency in authors’ contributions and responsibilities to promote integrity in scientific publication](http://www.pnas.org/content/115/11/2557) (Proceedings of the National Academy of Sciences 2018).
+
+1. "As the first step, we recommend that journals adopt the following statement as a best practice for crediting all authors of a paper:
+> Each author is expected to have made substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data; or the creation of new software used in the work; or have drafted the work or substantively revised it; AND to have approved the submitted version (and any substantially modified version that involves the author’s contribution to the study); AND to have agreed both to be personally accountable for the author’s own contributions and to ensure that questions related to the accuracy or integrity of any part of the work, even ones in which the author was not personally involved, are appropriately investigated, resolved, and the resolution documented in the literature.
+
+2. "As a second step, journals should clearly articulate their expectations for corresponding authors (CAs). Appropriate roles for the CAs are as follows: ensuring that all listed authors have approved the manuscript before submission and that all authors receive the submission and all substantive correspondence with editors, as well as the full reviews, verifying that all data, materials (including reagents), and code, even those developed or provided by other authors, comply with the transparency and reproducibility standards of both the field and journal."
+
+3. "Our third recommendation is that journals commit to use and where appropriate, extend the CRediT (Contributor Roles Taxonomy) taxonomy as, in our estimation, the best currently available method for embedding authors’ contributions in journal metadata."
+
+4. "Finally, we recommend that all journals in the physical, life, and social sciences require that authors have an ORCID iD and include it in the author metadata and all article presentations."
 
 
 
@@ -28,6 +50,12 @@ The tool reviewed guidelines from other academic associations and came out with 
 4. For large projects, what constitutes ‘fair’ allocation of authorship needs to be considered at the project (and possibly research group) level – not just on a paper by paper basis.
 5. Have an agreed for procedure for what to do if disputes do arise, and make sure junior researchers feel able to discuss their concerns with another senior researcher (outside of the project, if need be)
 
+### [Beyond authorship: attribution, contribution, collaboration, and credit](http://openscholar.mit.edu/sites/default/files/dept/files/lpub28-2_151-155.pdf) (Learned Publishing 2015)
+
+> Identifying specific contributions to published research will lead to appropriate credit, fewer author disputes, and 
+fewer disincentives to collaboration and the sharing of data and code.
+
+Describes the creation of Project CRediT in association with the Consortia Advancing Standards in Research Administration Information (CASRAI).
 
 ### [Let's Clarify Authorship on Scientific Papers](https://www.chronicle.com/article/Lets-Clarify-Authorship-on/148287) (Chronicle of Higer Education 2014)
 
@@ -38,6 +66,16 @@ This article points to the [International Committee of Medical Journal Editors](
 4. Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. 
 
 It also recommends the [digital taxonomy work in Nature](https://www.nature.com/news/publishing-credit-where-credit-is-due-1.15033) by Brand, Allen, Altman, Hlava, and Scott, that was later published in [Learned Publishing](http://openscholar.mit.edu/sites/default/files/dept/files/lpub28-2_151-155.pdf)
+
+### [Authorship Matrix: A Rational Approach to Quantify Individual Contributions and Responsibilities in Multi-Author Scientific Articles](https://link.springer.com/article/10.1007/S11948-013-9454-3) (Science and Engineering Ethics 2013)
+
+Suggests an authorship matrix of contributions.
+
+### [Authorship: Who's on first?](https://www.nature.com/nature/journal/v489/n7417/full/nj7417-591a.html) (Nature 2012)
+
+### [Who's on First? Listing Authors by Relative Contribution Trumps the Alphabet](http://www.jstor.org/stable/pdf/25699291.pdf?casa_token=X-yo0ToFyPMAAAAA:TcYtChu4XgYlvMXukyZgA-5D2ujtnydOaXLOwSlGlWJxvUDHl800LwD-aTauKOQqXGFaO2Uw2wbh5QzOrjOglhJo8JIdApJatL6B209mkz31sRSoVIsW) (Political Science & Politics 2010)
+
+> In all cases, articles should carry a short statement indicating the division of labor between the co-authors, even or especially if the contributions are equal.
 
 ### [Conventions of Scientific Authorship](http://www.sciencemag.org/careers/2010/04/conventions-scientific-authorship) (Science 2010)
 
