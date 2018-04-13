@@ -83,7 +83,7 @@ Suggests an authorship matrix of contributions.
 > 
 > "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
 
-### CRediT example:
+### CRediT example 1:
 
 From the Nature article "Genome evolution across 1,011 Saccharomyces cerevisiae isolates":
 
@@ -107,3 +107,7 @@ These authors jointly supervised this work: Patrick Wincker, Gianni Liti, Joseph
 **Contributions:** K.F. and A.Ll. prepared the DNA samples. A.S. and B.B. performed the phenotyping. J.P., M.D.C., A.F., J.-X.Y., D.P., A.B. and K.Le. analysed the data. C.C., K.La., J.-M.A., B.I., S.E., A.Le. and P.W. sequenced the genomes and produced the data. P.B., P.W., G.L. and J.S. contributed tools and materials. G.L. and J.S. conceived and coordinated the project. G.L. and J.S. wrote the paper with the input of J.P., M.D.C. and A.F.
 
 **Corresponding authors:** Correspondence to Gianni Liti or Joseph Schacherer.
+
+### CRediT example 2:
+
+Conceptualization, S.C.P. and S.Y.W.; Methodology, A.B., S.C.P., and S.Y.W.; Investigation, M.E., A.N.V., N.A.V., S.C.P., and S.Y.W.; Writing – Original Draft, S.C.P. and S.Y.W.; Writing – Review & Editing, S.C.P. and S.Y.W.; Funding Acquisition, S.C.P. and S.Y.W.; Resources, M.E.V and C.K.B.; Supervision, A.B., N.L.W., and A.A.D.
