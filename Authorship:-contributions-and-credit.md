@@ -10,8 +10,8 @@ MSSL believes that anyone that contributes to a paper should get credit, and tha
 * Each author shall approve of any submitted version of the work.
 * Each author shall be personally accountable for their contribution and shall resolve any questions of accuracy or integrity of any other part of the work.
 * The corresponding author shall ensure that all authors approve of a submitted work, receive any correspondence with editors, and verify that the work meets transparency and replicability standards.
-* Author contributions shall follow the CRediT taxonomy.
-* Authors are recommended to have (ORCID identifiers)[https://orcid.org/] to include in the work.
+* Author contributions shall follow the [CRediT taxonomy](https://docs.google.com/document/d/1aJxrQXYHW5U6By3KEAHrx1Iho6ioeh3ohNsRMwsoGPM/edit).
+* Authors are recommended to have [ORCID identifiers](https://orcid.org/) to include in the work.
 
 
 
