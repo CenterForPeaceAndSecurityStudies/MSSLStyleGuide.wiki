@@ -83,26 +83,32 @@ Suggests an authorship matrix of contributions.
 > 
 > "Working out relative importance of each person's contribution to the research will still be a judgment call," Stemwedel says. Documenting each author's contribution to the project is good practice, even if a journal doesn't require it, Biagioli advises. A bit of introspection can make the process go more smoothly, says Stemwedel, so "don't wait to for a manuscript to be drafted. At the very beginning of the project, sit down with the members of the team and the PI to discuss which part you plan to take responsibility for." "Revisit this idea at periodic intervals," Biagioli says, so that no one will be surprised to find themselves left off the list, or listed in the middle on a project that they once thought of as theirs.
 
-### To consider:
+### CRediT example:
 
-https://www.nature.com/nature/journal/v489/n7417/full/nj7417-591a.html
+From the Nature article "Genome evolution across 1,011 Saccharomyces cerevisiae isolates":
 
-https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/whos-on-first-listing-authors-by-relative-contribution-trumps-the-alphabet/CDB2F9B4AB95622A3A7046AF2A11131E
+Authors: 
 
-https://www.the-scientist.com/?articles.view/articleNo/49233/title/Coming-to-Grips-with-Coauthor-Responsibility/
+Jackson Peter, Matteo De Chiara, Anne Friedrich, Jia-Xing Yue, David Pflieger, Anders Bergström, Anastasie Sigwalt, Benjamin Barre, Kelle Freel, Agnès Llored, Corinne Cruaud, Karine Labadie, Jean-Marc Aury, Benjamin Istace, Kevin Lebrigand, Pascal Barbry, Stefan Engelen, Arnaud Lemainque, Patrick Wincker, Gianni Liti & Joseph Schacherer
 
-http://news.aag.org/2014/02/the-challenge-of-giving-credit-where-credit-is-due-whos-on-first/
+**Author Information:**
 
-https://link.springer.com/article/10.1007/S11948-013-9454-3
+These authors contributed equally: Jackson Peter, Matteo De Chiara.
 
-http://ccnmtl.columbia.edu/projects/rcr/rcr_authorship/winResources.html
+These authors jointly supervised this work: Patrick Wincker, Gianni Liti, Joseph Schacherer.
 
-https://onlinelibrary.wiley.com/doi/epdf/10.1087/20150211
+Affiliations:
 
-http://www.pnas.org/content/115/11/2557.short
+* Université de Strasbourg, CNRS, GMGM UMR 7156, Strasbourg, France; Jackson Peter, Anne Friedrich, David Pflieger, Anastasie Sigwalt, Kelle Freel & Joseph Schacherer
+* Université Côte d’Azur, CNRS, INSERM, IRCAN, Nice, France; Matteo De Chiara, Jia-Xing Yue, Anders Bergström, Benjamin Barre, Agnès Llored & Gianni Liti
+* Commissariat à l’Energie Atomique (CEA), Genoscope, Institut de Biologie François-Jacob, Evry, France; Corinne Cruaud, Karine Labadie, Jean-Marc Aury, Benjamin Istace, Stefan Engelen, Arnaud Lemainque & Patrick Wincker
+* Université Côte d’Azur, CNRS, IPMC, Sophia Antipolis, Valbonne, France; Kevin Lebrigand & Pascal Barbry
+* CNRS UMR 8030, Université d’Evry Val d’Essonne, Evry, France; Patrick Wincker
 
-https://orcid.org/
+Contributions:
 
-http://docs.casrai.org/CRediT
+K.F. and A.Ll. prepared the DNA samples. A.S. and B.B. performed the phenotyping. J.P., M.D.C., A.F., J.-X.Y., D.P., A.B. and K.Le. analysed the data. C.C., K.La., J.-M.A., B.I., S.E., A.Le. and P.W. sequenced the genomes and produced the data. P.B., P.W., G.L. and J.S. contributed tools and materials. G.L. and J.S. conceived and coordinated the project. G.L. and J.S. wrote the paper with the input of J.P., M.D.C. and A.F.
 
-https://www.sciencedirect.com/science/article/pii/S174391911731498X
+Corresponding authors:
+
+Correspondence to Gianni Liti or Joseph Schacherer.
