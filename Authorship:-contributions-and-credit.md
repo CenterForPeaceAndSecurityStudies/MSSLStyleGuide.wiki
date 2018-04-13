@@ -87,11 +87,11 @@ Suggests an authorship matrix of contributions.
 
 From the Nature article "Genome evolution across 1,011 Saccharomyces cerevisiae isolates":
 
-#### Authors: 
+#### AUTHORS:
 
 Jackson Peter, Matteo De Chiara, Anne Friedrich, Jia-Xing Yue, David Pflieger, Anders Bergström, Anastasie Sigwalt, Benjamin Barre, Kelle Freel, Agnès Llored, Corinne Cruaud, Karine Labadie, Jean-Marc Aury, Benjamin Istace, Kevin Lebrigand, Pascal Barbry, Stefan Engelen, Arnaud Lemainque, Patrick Wincker, Gianni Liti & Joseph Schacherer
 
-#### Author Information:
+#### AUTHOR INFORMATION:
 
 These authors contributed equally: Jackson Peter, Matteo De Chiara.
 
