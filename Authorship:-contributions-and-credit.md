@@ -87,28 +87,23 @@ Suggests an authorship matrix of contributions.
 
 From the Nature article "Genome evolution across 1,011 Saccharomyces cerevisiae isolates":
 
-Authors: 
+##### Authors: 
 
 Jackson Peter, Matteo De Chiara, Anne Friedrich, Jia-Xing Yue, David Pflieger, Anders Bergström, Anastasie Sigwalt, Benjamin Barre, Kelle Freel, Agnès Llored, Corinne Cruaud, Karine Labadie, Jean-Marc Aury, Benjamin Istace, Kevin Lebrigand, Pascal Barbry, Stefan Engelen, Arnaud Lemainque, Patrick Wincker, Gianni Liti & Joseph Schacherer
 
-**Author Information:**
+##### Author Information:
 
 These authors contributed equally: Jackson Peter, Matteo De Chiara.
 
 These authors jointly supervised this work: Patrick Wincker, Gianni Liti, Joseph Schacherer.
 
-Affiliations:
-
+**Affiliations:**
 * Université de Strasbourg, CNRS, GMGM UMR 7156, Strasbourg, France; Jackson Peter, Anne Friedrich, David Pflieger, Anastasie Sigwalt, Kelle Freel & Joseph Schacherer
 * Université Côte d’Azur, CNRS, INSERM, IRCAN, Nice, France; Matteo De Chiara, Jia-Xing Yue, Anders Bergström, Benjamin Barre, Agnès Llored & Gianni Liti
 * Commissariat à l’Energie Atomique (CEA), Genoscope, Institut de Biologie François-Jacob, Evry, France; Corinne Cruaud, Karine Labadie, Jean-Marc Aury, Benjamin Istace, Stefan Engelen, Arnaud Lemainque & Patrick Wincker
 * Université Côte d’Azur, CNRS, IPMC, Sophia Antipolis, Valbonne, France; Kevin Lebrigand & Pascal Barbry
 * CNRS UMR 8030, Université d’Evry Val d’Essonne, Evry, France; Patrick Wincker
 
-Contributions:
+**Contributions:** K.F. and A.Ll. prepared the DNA samples. A.S. and B.B. performed the phenotyping. J.P., M.D.C., A.F., J.-X.Y., D.P., A.B. and K.Le. analysed the data. C.C., K.La., J.-M.A., B.I., S.E., A.Le. and P.W. sequenced the genomes and produced the data. P.B., P.W., G.L. and J.S. contributed tools and materials. G.L. and J.S. conceived and coordinated the project. G.L. and J.S. wrote the paper with the input of J.P., M.D.C. and A.F.
 
-K.F. and A.Ll. prepared the DNA samples. A.S. and B.B. performed the phenotyping. J.P., M.D.C., A.F., J.-X.Y., D.P., A.B. and K.Le. analysed the data. C.C., K.La., J.-M.A., B.I., S.E., A.Le. and P.W. sequenced the genomes and produced the data. P.B., P.W., G.L. and J.S. contributed tools and materials. G.L. and J.S. conceived and coordinated the project. G.L. and J.S. wrote the paper with the input of J.P., M.D.C. and A.F.
-
-Corresponding authors:
-
-Correspondence to Gianni Liti or Joseph Schacherer.
+**Corresponding authors:** Correspondence to Gianni Liti or Joseph Schacherer.
