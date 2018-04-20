@@ -7,3 +7,12 @@ Github wiki's default edit mode is RMarkdown, so you can use one of the RMarkdow
 [RStudio PDF](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)  
 [Adam P's guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 
+### Table of contents
+There is no way to automatically generate a table of contents on a wiki page, but you can add one manually:
+
+```
+##### Table of Contents
+[Motivation](https://github.com/CenterForPeaceAndSecurityStudies/IISS/wiki/Undergrad-Coder-Instructions#motivation)  
+[Tasks - Wave 1](https://github.com/CenterForPeaceAndSecurityStudies/IISS/wiki/Undergrad-Coder-Instructions#tasks---wave-1)  
+[Tasks - Wave 2](https://github.com/CenterForPeaceAndSecurityStudies/IISS/wiki/Undergrad-Coder-Instructions#tasks---wave-2)
+```
