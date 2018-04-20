@@ -8,7 +8,7 @@ Github wiki's default edit mode is RMarkdown, so you can use one of the RMarkdow
 [Adam P's guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 
 ### Table of contents
-There is no way to automatically generate a table of contents on a wiki page, but you can add one manually:
+There is no way to automatically generate a table of contents on a wiki page, but you can add one manually by adding links to each section.  The link is the pages url with "#headername" added to the end of it, like so:
 
 ```
 ##### Table of Contents
