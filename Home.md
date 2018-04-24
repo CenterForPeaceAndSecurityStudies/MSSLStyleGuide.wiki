@@ -69,4 +69,6 @@ Each R-Markdown should be self-contained with unique outputs
 
 MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for Latex. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
 
-The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses work flow, templates, and best practices.
+LyX 2.3.0 is out and easy to install on Linux, but doesn't have an official easy-install version for Windows, but you can use the unofficial [LyXWinInstaller](https://sourceforge.net/projects/lyxwininstaller/?source=navbar), which will also update MikTex. [This link](http://ftp.lyx.de/LyXWinInstaller/LyX2.3.0/LyX-230-Installer-6.exe) will download the updater. 
+
+The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses workflow, templates, and best practices.
