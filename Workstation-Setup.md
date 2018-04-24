@@ -47,3 +47,17 @@ To be added.
 # Joining a project
 
 Now that your workstation is ready, you can move on to [project setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup).
+
+# LyX
+
+MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx?](http://minnie.tuhs.org/Seminars/Bond/LyX_Thesis/bondlyxtalk.pdf). If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo.
+
+LyX 2.3.0 is out and easy to install on Linux, but doesn't have an official easy-install version for Windows, but you can use the unofficial [LyXWinInstaller](https://sourceforge.net/projects/lyxwininstaller/?source=navbar), which will also update MikTex. [This link](http://ftp.lyx.de/LyXWinInstaller/LyX2.3.0/LyX-230-Installer-6.exe) will download the updater.
+
+The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses workflow, templates, and best practices.
+
+[Updating Lyx on Ubuntu](https://wiki.lyx.org/LyX/LyXOnUbuntu#toc3)
+
+[Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
+
+
