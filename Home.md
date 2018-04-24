@@ -37,7 +37,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 Underscores "_" not periods "."
 
-Check out styler package
+Check out [styler](https://cran.r-project.org/web/packages/styler/index.html) package
 
 ### Functions in R
 
