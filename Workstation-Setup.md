@@ -26,7 +26,7 @@ When ready Dropbox should look like below with "github_private" and (probably) "
 ![Dropbox setup](https://raw.githubusercontent.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/master/paper/figure/dropbox.png)
 
 
-Note that "github_private"" will initially be empty until you join specific projects.
+Note that "github_private" will initially be empty until you join specific projects.
 
 # R and RStudio
 
