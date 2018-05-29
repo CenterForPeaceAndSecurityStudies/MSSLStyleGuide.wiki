@@ -9,6 +9,9 @@ If you do not already have a github profile, [sign up for a free account](https:
 
 You also have to [download and install the git software](https://git-scm.com/downloads). Once you have R and RStudio installed, there are additional steps below to enable Git within RStudio.
 
+If you are using a mac, especially the Sierra or High Sierra OS, you may have to run the following from terminal for Git to work: `xcode-select --install`
+
+
 # Dropbox
 
 MSSL uses [Dropbox](https://www.dropbox.com) to share large and proprietary datasets; dropbox also helps users move between different workstations and keep them synced. 
