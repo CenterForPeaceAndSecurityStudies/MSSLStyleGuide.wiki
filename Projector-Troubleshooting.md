@@ -1,0 +1,2 @@
+# Projection is not oriented correctly. 
+Click the "Menu" button. Go to the "Installation" option. Selection the option for the correct mounting and orientation of the projector. In E145, the correct mounting option is "ceiling" and the correct orientation is "front".
