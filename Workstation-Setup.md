@@ -47,10 +47,6 @@ To set up Git with RStudio:
 
 To be added.
 
-# Joining a project
-
-Now that your workstation is ready, you can move on to [project setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup).
-
 # LyX
 
 MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx?](http://minnie.tuhs.org/Seminars/Bond/LyX_Thesis/bondlyxtalk.pdf). If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo.
@@ -63,4 +59,6 @@ The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyl
 
 [Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
 
+# Joining a project
 
+Now that your workstation is ready, you can move on to [project setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup).
