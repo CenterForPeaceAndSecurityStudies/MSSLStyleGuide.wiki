@@ -1,5 +1,5 @@
 
-Once you have completed the [workstation setup](https://centerforpeaceandsecuritystudies.github.io/MSSLStyleGuide/Workstation_Setup.nb.html), you are ready to setup a project or join in on an existing project. 
+Once you have completed the [workstation setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup), you are ready to setup a project or join in on an existing project. 
 
 # Create a project directory
 In RStudio, in the top left select **File -> New Project** or in the top right select **Project: (None) -> New Project**. A New Project window should appear giving three options to set up a project. Select **Version Control** then select **Git**. 
