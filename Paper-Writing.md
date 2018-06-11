@@ -24,6 +24,27 @@ If you will be using Lyx alot, you may want to add a button to save the pdf to y
 sudo chmod -R o+rw /usr/share/lyx2.3pre/ui/stdtoolbars.inc 
 ```
 
+### To consider:
+Overleaf, Sharelatex, Authorea, or GoogleDoc options:
 
+https://www.overleaf.com/
 
+https://www.sharelatex.com/
 
+https://www.sharelatex.com/blog/2017/07/20/sharelatex-joins-overleaf.html
+
+https://yelkhatib.wordpress.com/2017/01/21/collaborative-latex-editors/
+
+https://www.authorea.com/
+
+https://www.authorea.com/users/3/articles/108532-how-is-authorea-different-from-sharelatex-and-overleaf
+
+https://www.slant.co/topics/8032/~online-latex-editors
+
+https://www.slant.co/versus/20527/20529/~overleaf_vs_authorea
+
+https://simplystatistics.org/2016/04/21/writing/
+
+http://guides.lib.berkeley.edu/write-cite
+
+https://library.ucr.edu/about/events/web-based-collaborative-authoring-tools-google-docs-sharelatex-authorea-overleaf
