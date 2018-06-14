@@ -13,7 +13,7 @@ Additional folders may be used for some projects:
 * man - manual pages for your functions
 * tests - automated tests
 
-# Repository website
-Wiki - 
-Issues - 
-Slides - 
+## Repository website
+* [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - The wiki homepage should include a roadmap for the project. New pages should be added to store and organize information that doesn't belong elsewhere. 
+* Slides - MSSL uses [Google Slides](https://docs.google.com/presentation/u/0/) to create presentations to share our progress. We recommend creating one slide deck that gives an overview of the entire project, and additional presentations that goes into detail of project segments as useful. The wiki should have links to editable versions of any presentations (click share, set to "Anyone with the link can edit", and copy that link).
+* [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - The issue tab should be used to create issue tickets around anything that needs action including data coding, code writing, analysis, paper writing, and administrative support. You can use individual or team tags to call targeted attention to the issue and labels to help organize tickets.
