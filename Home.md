@@ -20,7 +20,9 @@ Documentation for MSSL projects should be kept in one of four places:
 
 [Workstation Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup) - How to install and setup the software that you will use
 
-[Project Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - How to get started on a specific project
+[Repository Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - How to get started on a specific project
+
+[Project Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - 
 
 [Setup for Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - Alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
 
