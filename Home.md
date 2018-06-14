@@ -22,7 +22,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 [Repository Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - How to get started on a specific project
 
-[Project Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - 
+[Project Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - 
 
 [Setup for Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - Alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
 
