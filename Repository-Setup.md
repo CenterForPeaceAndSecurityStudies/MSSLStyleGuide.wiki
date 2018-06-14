@@ -9,9 +9,6 @@ For **Repository URL:** paste in the project's Git website (ex. https://github.c
 # Pull the existing project files
 
 
-# Project directory organization
-
-
 # Setting up a new project directory
 
 In most cases you will be joining a package that is already setup, so after you pull all the folders and files will already be organized for you. 
