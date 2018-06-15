@@ -26,7 +26,7 @@ If you are setting up the package for the first time, you can use the package **
 
 ```{r}
 install.packages("devtools")
-devtools::install_github("r-lib/usethis")
+install.packages("usethis")
 library(usethis)
 create_package(getwd())
 ```
@@ -36,7 +36,7 @@ create_package(getwd())
 Note that one command may say that it cannot find the file DESCRIPTION. If you open DESCRIPTION from RStudio, that line should then work.
 
 ```{r}
-devtools::install_github("r-lib/callr")
+install.packages("callr")
 install.packages("testthat")
 use_mit_license("My Name")
 use_package("MASS", "Suggests")
@@ -55,3 +55,5 @@ dir.create(file.path(paste0(getwd(),"/inst"), "extdata"))
 dir.create(file.path(getwd(), "paper"))
 dir.create(file.path(paste0(getwd(),"/paper"), "figures"))
 ```
+
+If you get an error regarding RTools being incompatible, see [issue 21](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/issues/21).
