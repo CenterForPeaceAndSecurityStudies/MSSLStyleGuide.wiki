@@ -13,7 +13,7 @@ Most of our work is organized into three folders:
 * data - Small datasets you create and use during the project that would ok to go public. Large files that are over 100MB or are proprietary or otherwise private should not be saved in Github. See [Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Storing-Data).
 
 Additional folders may be used for some projects:
-* inst - Installed files. We use inst/extdata for small datasets from external sources that are used int he project. Large files that are over 100MB or are proprietary or otherwise private should not be saved in Github. See [Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Storing-Data). 
+* inst - Installed files. We use inst/extdata for small datasets from external sources that are used in the project. Large files that are over 100MB or are proprietary or otherwise private should not be saved in Github. See [Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Storing-Data). 
 * src - source files
 * man - manual pages for your functions
 * tests - automated tests
