@@ -41,7 +41,7 @@ Before you start working, you should always pull the repository from the cloud s
 You can now go into the folder and work as you normally would. To get to the files from Github Desktop, select **Repository -> Show in Exporer**. Most likely, the repository will have a folder named "Paper" that will contain any paper drafts.
 
 ### 3. Commit and Push
-When you have finished working and saved all of your changes, return to Github Desktop make sure "Current Repository" is the project you were working on. In the left column should be a list of the files that you have made changes to with. The files have boxes to their left, which must be checked to add them to the cloud. At the bottom of that column is a **Summary** box. You must enter something here, preferably a short note of what you worked on. You can now select **Commit to Master**. You have now commited your changes to a local restore point, but you still have to send it to the cloud. Select **Repository -> Push**. 
+When you have finished working and saved all of your changes, return to Github Desktop make sure "Current Repository" is the project you were working on. In the left column should be a list of the files that you have made changes to. The files have boxes to their left, which must be checked to add them to the cloud. At the bottom of that column is a **Summary** box. You must enter something here, preferably a short note of what you worked on. You can now select **Commit to Master**. You have now commited your changes to a local restore point, but you still have to send it to the cloud. Select **Repository -> Push**. 
 
 ### Troubleshooting
 
