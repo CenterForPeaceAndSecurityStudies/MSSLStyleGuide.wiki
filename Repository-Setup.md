@@ -1,15 +1,15 @@
 
 Once you have completed the [workstation setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup), you are ready to setup a project or join in on an existing project. 
 
-# Create a project directory
+# Create a project directory for an existing repository
 In RStudio, in the top left select **File -> New Project** or in the top right select **Project: (None) -> New Project**. A New Project window should appear giving three options to set up a project. Select **Version Control** then select **Git**. 
 
 For **Repository URL:** paste in the project's Git website (ex. https://github.com/centerforpeaceandsecuritystudies/MSSLStyleGuide). The **Project directory name:** will automatically fill in with the repository name (in example's case, "MSSLStyleGuide"). For **Create project as subdirectory of:**, select your dropbox folder "github_private" (so entry may become "~/Dropbox (rex)/github_private").
 
 # Pull the existing project files
+Once you create the directory for an existing repository, it will automatically pull the existing files. From now on you will manually have to commit and push files (in that order) to add your work to the repository and pull files to stay up to date with other team members' contributions. All of these commands can be done from the git tab in the top right pane of RStudio.
 
-
-# Setting up a new project directory
+# Setting up a new repository
 
 In most cases you will be joining a package that is already setup, so after you pull all the folders and files will already be organized for you. 
 
