@@ -45,7 +45,9 @@ To set up Git with RStudio:
 
 Rtools is a resource for building packages. You can install Rtools through R with the following:
 
-`install.packages("installr") <br> installr::install.Rtools()`
+`install.packages("installr")
+
+installr::install.Rtools()`
 
 # Latex
 
