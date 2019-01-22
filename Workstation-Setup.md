@@ -43,6 +43,10 @@ To set up Git with RStudio:
 3. Click Git/SVN
 4. Click Enable version control interface for RStudio projects
 
+Rtools is a resource for building packages. You can install Rtools through R with the following:
+`install.packages("installr")
+installr::install.Rtools()`
+
 # Latex
 
 To be added.
