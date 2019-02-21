@@ -57,3 +57,23 @@ dir.create(file.path(paste0(getwd(),"/paper"), "figures"))
 ```
 
 If you get an error regarding RTools being incompatible, see [issue 21](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/issues/21).
+
+5. Set up R file for imports
+
+In the R folder, create an R file titled _packagename_. Edit the code below for your package:
+
+`#' icb: A package for the international crisis behavior event dataset
+#'
+#' The icb package is amazing
+#'
+#' @section icb functions:
+#' The icb functions ...
+#'
+#' @docType package
+#' @name icb
+#'
+#' @importFrom magrittr %>%
+NULL
+`
+
+Now when you run the [documentation steps](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation), items in the import list will be added to the NAMESPACE, and will be automatically attached on the `loadall` command. 
