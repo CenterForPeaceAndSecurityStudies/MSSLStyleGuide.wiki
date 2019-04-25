@@ -35,6 +35,7 @@ Note that one command may say that it cannot find the file DESCRIPTION. If you o
 ```{r}
 devtools::install_github("r-lib/callr")
 install.packages("testthat")
+library(usethis)
 use_mit_license("My Name")
 use_package("MASS", "Suggests")
 use_roxygen_md()
