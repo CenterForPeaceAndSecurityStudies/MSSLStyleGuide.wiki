@@ -62,7 +62,7 @@ If you get an error regarding RTools being incompatible, see [issue 21](https://
 
 In the R folder, create an R file titled _packagename_. Edit the code below for your package:
 
-`#' icb: A package for the international crisis behavior event dataset
+```{r}#' icb: A package for the international crisis behavior event dataset
 #'
 #' The icb package is amazing
 #'
@@ -74,6 +74,6 @@ In the R folder, create an R file titled _packagename_. Edit the code below for 
 #'
 #' @importFrom magrittr %>%
 NULL
-`
+```
 
 Now when you run the [documentation steps](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation), items in the import list will be added to the NAMESPACE, and will be automatically attached on the `loadall` command. 
