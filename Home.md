@@ -64,6 +64,9 @@ Each R-Markdown should be self-contained with unique outputs
 
 ### Tables
 
+### Tools
+- OCR guide by Christiana Moore
+
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
 
 MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for Latex. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
