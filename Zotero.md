@@ -1,0 +1,3 @@
+[Zotero](https://www.zotero.org/) is a fantastic tool for collecting citation information and outputting .bib files to automate the creation of bibliographies. Zotero has standalone versions for every OS and has browser plugins for Chrome and Firefox. Much of zotero is relatively straightforward, the trickiest part for new users is [adding items](https://www.zotero.org/support/adding_items_to_zotero) from the browser.
+
+For new Monitor projects that are collecting articles, the project lead or a team member should create a Group Library in zotero and invite the other team members to it so that all the sources for a topic are grouped together.
