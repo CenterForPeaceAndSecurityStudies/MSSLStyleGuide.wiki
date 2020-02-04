@@ -11,6 +11,8 @@ For **Repository URL:** paste in the project's Git website (ex. https://github.c
 ## Pull the existing project files
 Once you create the directory for an existing repository, it will automatically pull the existing files. From now on you will manually have to commit and push files (in that order) to add your work to the repository and pull files to stay up to date with other team members' contributions. All of these commands can be done from the git tab in the top-right pane of RStudio.
 
+If the repository has already been set-up, then you're ready to go. If you are setting it up yourself, see the next section.
+
 # Setting up a new repository
 
 In most cases you will be joining a package that is already setup, so after you pull all the folders and files will already be organized for you. 
