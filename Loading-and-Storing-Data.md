@@ -21,7 +21,8 @@ The typical loading function will have the following structure:
 ```{r}
 load_dataname <- function(fromscratch = T){
   if(fromscratch = T){
-    LOAD RAW DATA DIRECTLY FROM INTERNET
+    LOAD RAW DATA DIRECTLY FROM INTERNET 
+      (IF NOT POSSIBLE, THEN FROM DROPBOX IF LARGE, OTHERWISE GITHUB)
     STANDARDIZE AND CLEAN
     SAVE STANDARDIZED DATA
   }else{
@@ -29,12 +30,6 @@ load_dataname <- function(fromscratch = T){
   }
 }
 ```
-
-
-
-
-
-
 
 To guarantee that data loading works across the team, almost always be loaded from either the github repository or from the dropbox folder "MSSL".
 
