@@ -28,9 +28,8 @@ Documentation for MSSL projects should be kept in one of four places:
 
 ## Datawork
 
+* [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data)
 * [Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions)
-* [Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Storing-Data)
-* [Loading Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-Data)
 
 ### General Coding
 
