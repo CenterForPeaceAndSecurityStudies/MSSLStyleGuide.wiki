@@ -6,13 +6,21 @@ The typical loading function will have the following structure:
 
 `
 load_dataname <- function(fromscratch = T){
+
   if(fromscratch = T){
+
     LOAD RAW DATA DIRECTLY FROM INTERNET
+
     STANDARDIZE AND CLEAN
+
     SAVE STANDARDIZED DATA
+
   }else{
+
     LOAD STANDARDIZED DATA
+
   }
+
 }
 `
 
