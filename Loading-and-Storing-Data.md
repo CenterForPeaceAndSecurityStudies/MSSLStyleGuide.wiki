@@ -51,10 +51,9 @@ path <- paste0(here::here(), "/isnt/extdata/foldername")
 
 # get a list of files
 files_list <- list.files(path = path)
-    icb_worker_saves <- lapply(files_worker_saves, readRDS) #Read the files into memory in parallel
 
 # read in to a list of dataframes
-big.list.of.data.frames <- lapply(files, read.table, 
+big.list.of.data.frames <- lapply(files_list , read.table, 
                                   skip = 3,header = TRUE,
                                   stringsAsFactors = FALSE)
 
