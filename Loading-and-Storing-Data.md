@@ -35,9 +35,29 @@ To guarantee that data loading works across the team, almost always be loaded fr
 
 There are a few ways to do this using the function ```here::here()``` or ```system.file()``` so that it will work across machines. The examples below use ```readRDS()``` as an example, or other functions like ```read.csv2()``` will work similarly. Just be sure that the path is correct and machine neutral (assuming that everyone on the team has set-up their dropbox and github folders as per the [Workstation Setup directions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup).
 
-### Reading from Dropbox
+**Reading from Dropbox**
 df <- readRDS(file=paste0(here::here(),'/../../MSSL/projects/package_name/data/file_name.Rds')
 
-### Reading from github repository
+**Reading from github repository**
 df <- readRDS(system.file("extdata", "file_name.Rds", package = "BenchmarkingWar"))
 
+### Loading Across Multiple Files
+
+Loading across a large number of files can be simplified by reading in the file names and then applying a function across the list of names. Below is an example of what this could look like, but details will vary across cases.
+
+```{r}
+# set path to folder with the files
+path <- paste0(here::here(), "/isnt/extdata/foldername")
+
+# get a list of files
+files_list <- list.files(path = path)
+    icb_worker_saves <- lapply(files_worker_saves, readRDS) #Read the files into memory in parallel
+
+# read in to a list of dataframes
+big.list.of.data.frames <- lapply(files, read.table, 
+                                  skip = 3,header = TRUE,
+                                  stringsAsFactors = FALSE)
+
+# bind dataframes together
+big.data.frame <- do.call(rbind,big.list.of.data.frames)
+```
