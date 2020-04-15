@@ -63,7 +63,7 @@ Each R-Markdown should be self-contained with unique outputs
 
 ### Tables
 
-### Tools
+### [Tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools)
 - [OCR guide by Christiana Moore](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/ocr_tesseract_guide.pdf)
 
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
