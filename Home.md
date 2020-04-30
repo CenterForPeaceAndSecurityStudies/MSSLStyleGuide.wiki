@@ -48,7 +48,7 @@ Documentation for MSSL projects should be kept in one of four places:
 #### Packages
 
 - All calls to external packages should made on the Imports and Suggests lines in the DESCRIPTION file. Any calls to library() in the analysis should be commented out.
-- [Packrat](https://rstudio.github.io/packrat/)
+- See the [Packrat](https://rstudio.github.io/packrat/) documentation for more information on reproducible package management. 
 
 ### Analysis in R-Notebook
 
