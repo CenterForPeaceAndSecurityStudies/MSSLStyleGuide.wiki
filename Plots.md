@@ -1,8 +1,21 @@
-### Network Plots
+MSSL follows Hadley Wickham's guide to data visualization as described at https://r4ds.had.co.nz/data-visualisation.html. It is important that our plots are tidy, accurate, and easy to interpret. This section outlines some general rules for visualizing data, as well as some specific plot types. 
 
-[Katherine Ognyanova PlotNet 2017](http://kateto.net/wp-content/uploads/2017/06/Polnet%202017%20R%20Network%20Visualization%20Workshop.pdf)
+### General Rules and Templates
 
-MSSL used this guide to create network plots of [wikidata](https://centerforpeaceandsecuritystudies.github.io/NamedEntities/07_wikidata_hierarchy.nb.html) for polities and [conflict](https://centerforpeaceandsecuritystudies.github.io/BenchmarkingWar/04_war_wikidata_hierarchy.nb.html).
+### Specific Plot Types 
 
-### UpSet Plots
-[UpSet guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/upset_plot_brailey.pdf)
+#### Network Plots
+
+* [Katherine Ognyanova PlotNet 2017](http://kateto.net/wp-content/uploads/2017/06/Polnet%202017%20R%20Network%20Visualization%20Workshop.pdf)
+
+* MSSL used this guide to create network plots of [wikidata](https://centerforpeaceandsecuritystudies.github.io/NamedEntities/07_wikidata_hierarchy.nb.html) for polities and [conflict](https://centerforpeaceandsecuritystudies.github.io/BenchmarkingWar/04_war_wikidata_hierarchy.nb.html).
+
+#### UpSet Plots
+* [UpSet guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/upset_plot_brailey.pdf) 
+* These plots are useful when visualizing multiple columns of binary data.
+
+#### Ontologies and Dendrograms
+
+#### Maps
+
+#### Waffle Plots
