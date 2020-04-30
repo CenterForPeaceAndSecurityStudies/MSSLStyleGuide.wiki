@@ -33,16 +33,17 @@ Documentation for MSSL projects should be kept in one of four places:
 
 ### General Coding
 
-Underscores "_" not periods "."
+* When naming objects, use underscores ("_"), not periods (".") or CamelCase.
 
-Check out [styler](https://cran.r-project.org/web/packages/styler/index.html) package
+* Check out [styler](https://cran.r-project.org/web/packages/styler/index.html) package for more information. 
 
 ### Functions in R
 
 #### Calling Functions
 
-- [Calling functions from other packages](http://kbroman.org/pkg_primer/pages/depends.html)
-- As a lab, we'll be using the :: operator every single time we call a function from an external package, e.g. glue::glue, plyr::dplyr
+- As a lab, we'll be using the :: operator every single time we call a function from an external package, e.g. glue::glue, plyr::dplyr. See [here](http://kbroman.org/pkg_primer/pages/depends.html) for more information on calling functions from packages. 
+- There are two exceptions. Markdown files should load *magrittr* for the "pipe" (%>%) function, and *ggplot2* for visualizing data. 
+
 
 #### Packages
 
