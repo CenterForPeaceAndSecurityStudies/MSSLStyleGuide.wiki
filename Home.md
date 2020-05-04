@@ -23,7 +23,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 * [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
 * [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - Anything that needs action, including data coding, code writing, analysis, paper writing, and admin
-* [RNotebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis
+* [R-Notebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis
 * [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data
 
 ## Datawork
@@ -58,7 +58,7 @@ Documentation for MSSL projects should be kept in one of four places:
 ### R-Markdown
 
 * Each R-Markdown should be self-contained with unique outputs. 
-* See [here]() for an outline of the suggested preamble for R-Markdown files.
+* See [here](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks) for an outline of the suggested preamble for R-Markdown files.
 
 ### Plots
 
