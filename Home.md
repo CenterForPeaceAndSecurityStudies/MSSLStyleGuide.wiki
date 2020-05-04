@@ -35,36 +35,42 @@ Documentation for MSSL projects should be kept in one of four places:
 
 * When naming objects, use underscores ("_"), not periods (".") or CamelCase.
 
-* Check out [styler](https://cran.r-project.org/web/packages/styler/index.html) package for more information. 
+* Check out the [styler](https://cran.r-project.org/web/packages/styler/index.html) package for more information. 
 
 ### Functions in R
 
 #### Calling Functions
 
-- As a lab, we'll be using the :: operator every single time we call a function from an external package, e.g. glue::glue, plyr::dplyr. See [here](http://kbroman.org/pkg_primer/pages/depends.html) for more information on calling functions from packages. 
-- There are two exceptions. Markdown files should load *magrittr* for the "pipe" (%>%) function, and *ggplot2* for visualizing data. 
+* As a lab, we'll be using the :: operator every single time we call a function from an external package, e.g. glue::glue, plyr::dplyr. See [here](http://kbroman.org/pkg_primer/pages/depends.html) for more information on calling functions from packages. 
+* There are two exceptions. Markdown files should load *magrittr* for the "pipe" (%>%) function, and *ggplot2* for visualizing data. 
 
 
 #### Packages
 
-- All calls to external packages should made on the Imports and Suggests lines in the DESCRIPTION file. Any calls to library() in the analysis should be commented out.
-- See the [Packrat](https://rstudio.github.io/packrat/) documentation for more information on reproducible package management. 
+* All calls to external packages should made on the Imports and Suggests lines in the DESCRIPTION file. Any calls to library() in the analysis should be commented out.
+* See the [Packrat](https://rstudio.github.io/packrat/) documentation for more information on reproducible package management. 
 
 ### Analysis in R-Notebook
 
-All analysis should be in an R-Notebook.
-
-select File -> New File -> R Notebook
+* All analysis should be in an R-Notebook.
+* R-Notebooks can be accessed in File -> New File -> R Notebook.
 
 ### R-Markdown
 
-Each R-Markdown should be self-contained with unique outputs 
+* Each R-Markdown should be self-contained with unique outputs. 
+* See [here]() for an outline of the suggested preamble for R-Markdown files.
 
-### [Plots](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots)
+### Plots
 
-### [Tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables)
+* See the Wiki page for [plots and visualizations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) in R and other software. 
 
-### [Tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools)
+### Tables
+
+* See the Wiki page for [tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) in R and LaTex.
+
+### Tools
+
+* See the Wiki page for [tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools) in R. 
 
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
 
