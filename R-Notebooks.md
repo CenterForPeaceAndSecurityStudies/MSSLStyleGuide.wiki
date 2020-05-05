@@ -1,3 +1,6 @@
+R-Notebooks and R-Markdown files should be formatted in line with the example below.
+
+#### Preamble
 ```R
 
 ---
@@ -24,7 +27,15 @@ body .main-container {
     max-width: 2000px;
 }
 </style>
+```
 
+These setting ensure that the file compiles to HTML correctly. 
+
+#### Document Set Up
+
+After specifying the preamble, one should specify whether to include R code chunks (echo = TRUE) and to clear the global environment. Then, any essential packages that need to be loaded can be done in the next chunk. 
+
+```R
 # Preliminaries
 ```{r setup, include=FALSE}
 rm(list=ls())
