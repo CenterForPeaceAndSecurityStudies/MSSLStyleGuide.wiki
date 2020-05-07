@@ -1,3 +1,14 @@
+#### Analysis in R-Notebook
+
+* All analysis should be in an R-Notebook.
+* R-Notebooks can be accessed in File -> New File -> R Notebook.
+
+#### R-Markdown
+
+* Each R-Markdown should be self-contained with unique outputs. 
+* See [here](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks) for an outline of the suggested preamble for R-Markdown files.
+
+
 R-Notebooks and R-Markdown files should be formatted in line with the example below.
 
 #### Preamble
