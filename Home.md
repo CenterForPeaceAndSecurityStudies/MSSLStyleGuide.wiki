@@ -30,11 +30,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 * [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
 * [Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions) - how to automate operations. 
-* [General Coding Practices]()
-* When naming objects, use underscores ("_"), not periods (".") or CamelCase.
-
-* Check out the [styler](https://cran.r-project.org/web/packages/styler/index.html) package for more information. 
-
+* [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 
 ### Functions in R
 
