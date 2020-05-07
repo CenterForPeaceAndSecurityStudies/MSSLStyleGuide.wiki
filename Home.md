@@ -31,30 +31,12 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
-* [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages)
-* [Using R-Markdown and R-Notebook]()
+* [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages) - how to call and use packages in R. 
+* [Using R-Markdown and R-Notebook](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown)
 
-
-### Analysis in R-Notebook
-
-* All analysis should be in an R-Notebook.
-* R-Notebooks can be accessed in File -> New File -> R Notebook.
-
-### R-Markdown
-
-* Each R-Markdown should be self-contained with unique outputs. 
-* See [here](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks) for an outline of the suggested preamble for R-Markdown files.
-
-### Plots
-
+## Data Visualization
 * See the Wiki page for [plots and visualizations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) in R and other software. 
-
-### Tables
-
 * See the Wiki page for [tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) in R and LaTex.
-
-### Tools
-
 * See the Wiki page for [tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools) in R. 
 
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
