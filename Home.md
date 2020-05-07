@@ -38,10 +38,7 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Plots](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) - a guide to visualizing data with general coding practices and plot examples. 
 * [Tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) - create clear and reproducible tables using R and LaTeX. 
 
-## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
-
-MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for LaTeX. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
-
-LyX 2.3.0 is out and easy to install on Linux, but doesn't have an official easy-install version for Windows, but you can use the unofficial [LyXWinInstaller](https://sourceforge.net/projects/lyxwininstaller/?source=navbar), which will also update MikTex. [This link](http://ftp.lyx.de/LyXWinInstaller/LyX2.3.0/LyX-230-Installer-6.exe) will download the updater. 
-
-The [Paper Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) page discusses workflow, templates, and best practices.
+## Paper Writing
+* [Paper Writing Guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) - a comprehensive guide on writing papers using LaTeX.
+* [Collaborative Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - how to set up a repository to ease collaboration within projects. 
+* [Zotero](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Zotero) - use Zotero to manage bibliographies. 
