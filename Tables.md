@@ -2,3 +2,4 @@
 * kable 
 * xtable
 * stargazer 
+* texreg
