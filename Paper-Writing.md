@@ -1,14 +1,15 @@
 MSSL papers will be kept as .TeX documents.
 
 ## Lyx 
+* MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for LaTeX. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. [Why Lyx](http://minnie.tuhs.org/Seminars/Bond/LyX_Thesis/bondlyxtalk.pdf)?
 
-MSSL prefers [Lyx](https://www.lyx.org/Home), a sort of Word for Latex. [Why Lyx](http://minnie.tuhs.org/Seminars/Bond/LyX_Thesis/bondlyxtalk.pdf)?
+* LyX 2.3.0 is out and easy to install on Linux, but doesn't have an official easy-install version for Windows, but you can use the unofficial [LyXWinInstaller](https://sourceforge.net/projects/lyxwininstaller/?source=navbar), which will also update MikTex. [This link](http://ftp.lyx.de/LyXWinInstaller/LyX2.3.0/LyX-230-Installer-6.exe) will download the updater.
 
-[Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf)
+* Additional help can be found at [Lyx tips](http://pages.cs.wisc.edu/~aanjneya/courses/cs412-s15/lyx_guide/lyx_tips.pdf). 
 
-If the default LyX installers for Windows, use the [mirror](http://ftp.ntua.gr/pub/X11/LyX/bin/) they link to.
+* If the default LyX installers for Windows, use the [mirror](http://ftp.ntua.gr/pub/X11/LyX/bin/) they link to.
 
-[Updating Lyx on Ubuntu](https://wiki.lyx.org/LyX/LyXOnUbuntu#toc3)
+* Information on [updating Lyx on Ubuntu](https://wiki.lyx.org/LyX/LyXOnUbuntu#toc3).
 
 ### Import .tex
 To open a .tex file in Lyx, use File -> Import -> Latex(Plain)
