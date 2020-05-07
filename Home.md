@@ -23,7 +23,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 * [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
 * [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - anything that needs action, including data coding, code writing, analysis, paper writing, and admin.
-* [R-Notebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis.
+* [Using R-Markdown and R-Notebook](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown)  - documentation related to data and analysis.
 * [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data.
 
 ## Datawork
@@ -32,7 +32,7 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 * [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages) - how to call and use packages in R. 
-* [Using R-Markdown and R-Notebook](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown)
+
 
 ## Data Visualization
 * See the Wiki page for [plots and visualizations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) in R and other software. 
