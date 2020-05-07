@@ -32,7 +32,7 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 * [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages)
-
+* [Using R-Markdown and R-Notebook]()
 
 
 ### Analysis in R-Notebook
