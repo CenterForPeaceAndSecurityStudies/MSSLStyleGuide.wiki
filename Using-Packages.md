@@ -1,0 +1,2 @@
+* All calls to external packages should made on the Imports and Suggests lines in the DESCRIPTION file. Any calls to library() in the analysis should be commented out.
+* See the [Packrat](https://rstudio.github.io/packrat/) documentation for more information on reproducible package management. 
