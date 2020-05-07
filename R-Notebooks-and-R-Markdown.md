@@ -6,8 +6,6 @@
 #### R-Markdown
 
 * Each R-Markdown should be self-contained with unique outputs. 
-* See [here](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks) for an outline of the suggested preamble for R-Markdown files.
-
 
 R-Notebooks and R-Markdown files should be formatted in line with the example below.
 
