@@ -1,9 +1,9 @@
 Research projects at the cPASS Machine-Learning for Social Science Lab (MSSL) are complex in terms of authors, methods, and data. MSSL has adopted a project management system based on Github, RStudio, and Latex that is:
 
-* efficient - everyone has access to every part of the project
-* organized - establishes a central repository for data, analysis, issues, and tasks
-* transparent - changes are tracked and previous iterations can be instantly recalled
-* replicable - when ready the repository can be made public and serve as the replication package
+* efficient - everyone has access to every part of the project.
+* organized - establishes a central repository for data, analysis, issues, and tasks.
+* transparent - changes are tracked and previous iterations can be instantly recalled.
+* replicable - when ready the repository can be made public and serve as the replication package.
 
 This Github repository titled MSSLStyleGuide documents this system as it develops and guides new users in setting up a work station, joining a project, and developing and documenting content.
 
@@ -11,31 +11,30 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 ## Setup
 
-* [Workstation Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup) - How to install and setup the software that you will use
-* [Repository Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - How to get started on a specific project
-* [Project/Package Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - initial setup for a new project / package
-* [Writing Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - Alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
-* [Project Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Organization) - Some guidelines on where to keep what.
+* [Workstation Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Workstation-Setup) - how to install and setup the software that you will use.
+* [Repository Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Repository-Setup) - how to get started on a specific project.
+* [Project/Package Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - initial setup for a new project / package.
+* [Writing Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
+* [Project Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Organization) - some guidelines on where to keep what.
 
 ## Documentation
 
 Documentation for MSSL projects should be kept in one of four places:
 
 * [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
-* [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - Anything that needs action, including data coding, code writing, analysis, paper writing, and admin
-* [R-Notebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis
-* [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data
+* [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - anything that needs action, including data coding, code writing, analysis, paper writing, and admin.
+* [R-Notebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis.
+* [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data.
 
 ## Datawork
 
-* [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data)
-* [Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions)
-
-### General Coding
-
+* [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
+* [Writing Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-Functions) - how to automate operations. 
+* [General Coding Practices]()
 * When naming objects, use underscores ("_"), not periods (".") or CamelCase.
 
 * Check out the [styler](https://cran.r-project.org/web/packages/styler/index.html) package for more information. 
+
 
 ### Functions in R
 
