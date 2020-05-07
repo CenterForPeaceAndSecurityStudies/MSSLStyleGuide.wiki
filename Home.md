@@ -21,7 +21,7 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 
 Documentation for MSSL projects should be kept in one of four places:
 
-* [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
+* [Functions Documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions-Documentation) - ROxygen comments describing the function's purpose, usage, and parameters
 * [Issues](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Issues) - anything that needs action, including data coding, code writing, analysis, paper writing, and admin.
 * [R-Notebooks](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/RNotebooks)  and [README](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/README)  - documentation related to data and analysis.
 * [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data.
