@@ -32,16 +32,15 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 * [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages) - how to call and use packages in R. 
-
+* [Tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools) - an overview of useful tools for data entry and analysis. 
 
 ## Data Visualization
-* See the Wiki page for [plots and visualizations](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) in R and other software. 
-* See the Wiki page for [tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) in R and LaTex.
-* See the Wiki page for [tools](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tools) in R. 
+* [Plots](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Plots) - a guide to visualizing data with general coding practices and plot examples. 
+* [Tables](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) - create clear and reproducible tables using R and LaTeX. 
 
 ## [Paper Writing guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing)
 
-MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for Latex. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
+MSSL writes with TeX, but prefers the document processor [LyX](https://www.lyx.org/), a sort of Word for LaTeX. If you use LyX for editing, you should still save/export as a .tex file to push to the Github repo. 
 
 LyX 2.3.0 is out and easy to install on Linux, but doesn't have an official easy-install version for Windows, but you can use the unofficial [LyXWinInstaller](https://sourceforge.net/projects/lyxwininstaller/?source=navbar), which will also update MikTex. [This link](http://ftp.lyx.de/LyXWinInstaller/LyX2.3.0/LyX-230-Installer-6.exe) will download the updater. 
 
