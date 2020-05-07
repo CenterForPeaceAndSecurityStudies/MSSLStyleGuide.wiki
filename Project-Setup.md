@@ -76,4 +76,4 @@ In the R folder, create an R file titled _packagename_. Edit the code below for 
 NULL
 ```
 
-Now when you run the [documentation steps](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation), items in the import list will be added to the NAMESPACE, and will be automatically attached on the `loadall` command. 
+Now when you run the [documentation steps](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions-Documentation), items in the import list will be added to the NAMESPACE, and will be automatically attached on the `loadall` command. 
