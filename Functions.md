@@ -4,7 +4,7 @@
 - The name of the file should be the same as the name of the function
 - [Functions should have documentation using roxygen headers](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Function-Documentation)
 
-### fromscratch
+#### fromscratch
 
 For long functions that create and output a dataframe, it may make sense to give it the parameter "fromscratch" to give the option of loading the most recent output from this function. This code will likely look like this:
 
