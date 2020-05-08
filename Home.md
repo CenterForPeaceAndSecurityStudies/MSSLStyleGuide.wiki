@@ -16,6 +16,7 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 * [Project/Package Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Setup) - initial setup for a new project / package.
 * [Writing Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
 * [Project Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Organization) - some guidelines on where to keep what.
+* [Dropbox Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Dropbox-organization) - using Dropbox with Git Version Control. 
 
 ## Documentation
 
@@ -29,6 +30,7 @@ Documentation for MSSL projects should be kept in one of four places:
 ## Datawork
 
 * [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
+* [Package Paths](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Package-Paths) - different ways to store data in a R package. 
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 * [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Packages) - how to call and use packages in R. 
@@ -43,3 +45,7 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Collaborative Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - how to set up a repository to ease collaboration within projects. 
 * [Zotero](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Zotero) - use Zotero to manage bibliographies. 
 * [Authorship](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Authorship) - information on authorship and collaboration. 
+
+## Issues and Troubleshooting
+* [R Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Code-Troubleshooting) - examples and solutions to common R-related problems.
+* [Miscellaneous Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Miscellaneous-Issues-Troubleshooting)
