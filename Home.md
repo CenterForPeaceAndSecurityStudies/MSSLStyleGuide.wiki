@@ -27,6 +27,10 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Using R-Markdown and R-Notebook](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown)  - documentation related to data and analysis.
 * [Wiki](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Wiki) - information relevant to the project that doesn't need action and isn't tied to the code or data.
 
+## Installing External Software
+* [Apache Spark and sparklyr](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Apache-Spark-and-Sparklyr) - allows users to query data in Spark using SQL.
+* [Ubuntu](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Ubuntu-Installation) - a free and open-source Linux operating system.
+
 ## Datawork
 
 * [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
