@@ -52,4 +52,4 @@ Documentation for MSSL projects should be kept in one of four places:
 
 ## Issues and Troubleshooting
 * [R Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Code-Troubleshooting) - examples and solutions to common R-related problems.
-* [Miscellaneous Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Miscellaneous-Issues-Troubleshooting)
+* [Miscellaneous Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Miscellaneous-Issues-Troubleshooting) - examples and solutions to non-coding-related issues. 
