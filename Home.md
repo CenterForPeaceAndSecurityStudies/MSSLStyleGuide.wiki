@@ -42,3 +42,4 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Paper Writing Guide](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Paper-Writing) - a comprehensive guide on writing papers using LaTeX.
 * [Collaborative Writing](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - how to set up a repository to ease collaboration within projects. 
 * [Zotero](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Zotero) - use Zotero to manage bibliographies. 
+* [Authorship](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Authorship) - information on authorship and collaboration. 
