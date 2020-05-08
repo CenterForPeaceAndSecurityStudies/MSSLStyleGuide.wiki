@@ -1,4 +1,4 @@
-Research projects at the cPASS Machine-Learning for Social Science Lab (MSSL) are complex in terms of authors, methods, and data. MSSL has adopted a project management system based on Github, RStudio, and Latex that is:
+Research projects at the cPASS Machine-Learning for Social Science Lab (MSSL) are complex in terms of authors, methods, and data. MSSL has adopted a project management system based on Github, RStudio, and LaTeX that is:
 
 * efficient - everyone has access to every part of the project.
 * organized - establishes a central repository for data, analysis, issues, and tasks.
