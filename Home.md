@@ -33,8 +33,7 @@ Documentation for MSSL projects should be kept in one of four places:
 
 ## Datawork
 
-* [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner.
-* [Package Paths](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Package-Paths) - different ways to store data in a R package. 
+* [Loading and Storing Data](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Loading-and-Storing-Data) - how to read-in and save datasets in a clear and reproducible manner. 
 * [Functions](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Functions) - how to correctly automate and document operations. 
 * [General Coding Practices](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/General-Coding-Practices) - rules of thumb for clear and concise coding. 
 * [Packages](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Packages) - how to call and use packages in R. 
