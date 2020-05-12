@@ -17,6 +17,7 @@ This Github repository titled MSSLStyleGuide documents this system as it develop
 * [Writing Setup](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Setup-for-Writing) - alternative setup and workflow instructions for those who will only be contributing to papers and will not need R/RStudio.
 * [Project Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Project-Organization) - some guidelines on where to keep what.
 * [Dropbox Organization](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Dropbox-organization) - using Dropbox with Git Version Control. 
+* [Using Git](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Using-Git) - some tips for pushing and pulling to and from a repository. 
 
 ## Documentation
 
