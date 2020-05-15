@@ -65,4 +65,4 @@ library(ggplot2)
 DT::datatable(my_data, options = list(pageLength = 10))
 ```
 
-* More information on htmlwidgets for R-Markdown can be found [here](https://www.htmlwidgets.org/showcase_datatables.html)
+* More information on htmlwidgets for R-Markdown can be found [here](https://www.htmlwidgets.org/showcase_datatables.html).
