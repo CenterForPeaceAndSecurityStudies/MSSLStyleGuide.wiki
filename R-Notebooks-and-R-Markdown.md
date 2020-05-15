@@ -1,3 +1,6 @@
+#### What is the difference? 
+* R-Markdown and R-Notebook files are essentially the same. They are both saved as .Rmd files and they operate identically. The only discernible difference is that R-Markdown files have a more extensive template when one creates a new file. However, given that these templates are usually deleted after the file is created, and replaced with code relevant to the project, the difference between Notebooks and Markdown files is negligible. 
+
 #### Analysis in R-Notebook
 
 * All analysis should be in an R-Notebook.
@@ -54,3 +57,12 @@ knitr::opts_chunk$set(echo = TRUE)
 library(magrittr)
 library(ggplot2)
 ```
+
+#### Creating interactive tables 
+* One particularly useful package for table presentation in Rmd is DT::datatable. This allows users to subset and search for data within a table. 
+```
+# Example 
+DT::datatable(my_data, options = list(pageLength = 10))
+```
+
+* More information on htmlwidgets for R-Markdown can be found [here](https://www.htmlwidgets.org/showcase_datatables.html)
