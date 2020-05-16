@@ -5,7 +5,19 @@ MSSL follows Hadley Wickham's guide to data visualization as described at https:
 * Code used to generate these plots must be reproducible.
 
 #### In ggplot2
-* example of theme()
+* Generally speaking (plot style-dependent, of course), it is good to append these theme() settings to one's ggplot2 object: 
+```
+... + 
+theme_bw() +
+theme(panel.grid = element_blank(),
+        title = element_text(size = 16),
+        axis.title.x = element_text(size = 12),
+        axis.title.y = element_text(size = 12),
+        axis.text.x = element_text(size = 12, angle = 90),
+        axis.text.y = element_text(size = 8),
+        strip.text = element_text(size = 12)
+```
+* This ensures that legend text, axis text, and titles are legible. 
 
 #### Further resources
 * The [ggplot2 cookbook](http://www.cookbook-r.com/Graphs/) has some very helpful resources.
