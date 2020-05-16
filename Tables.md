@@ -1,7 +1,26 @@
 #### Overview
 * One can easily embed LaTeX tables within an R-Markdown document. LaTeX tables are useful when presenting summary statistics and regression tables. 
 * There are a number of packages that allow for LaTeX outputs:
-   * kable 
-   * xtable
-   * stargazer 
-   * texreg
+   * [kable (from knitr)](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html) 
+   * [kableExtra](https://www.rdocumentation.org/packages/kableExtra/versions/1.1.0)
+   * [xtable](https://cran.r-project.org/web/packages/xtable/vignettes/xtableGallery.pdf)
+   * [stargazer](https://cran.r-project.org/web/packages/stargazer/vignettes/stargazer.pdf) 
+   * [texreg](https://cran.r-project.org/web/packages/texreg/texreg.pdf)
+* An example using knitr::kable and kableExtra. These packages allow you to manipulate and visualize tables in one continuous chunk: 
+```
+my_df %>% 
+  dplyr::select(-my_var) %>%
+  dplyr::summarize_all(funs(round(mean(.), 2))) %>% 
+  knitr::kable("latex", 
+          booktabs = T, 
+          escape = T,
+          col.names = linebreak(c("Column Name 1", 
+                                  "Column Name 2"), 
+                                align = "c"),
+          caption = "My Title (2020)",
+          linesep = "",
+          align = rep("c", 2)) %>% 
+  kableExtra::add_footnote("My footnote") %>% 
+  kableExtra::column_spec(1:2, width = "20em") %>%
+  kableExtra::kable_styling(font_size = 10) 
+```
