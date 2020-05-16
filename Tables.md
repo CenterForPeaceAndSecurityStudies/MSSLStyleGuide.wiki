@@ -24,3 +24,10 @@ my_df %>%
   kableExtra::column_spec(1:2, width = "20em") %>%
   kableExtra::kable_styling(font_size = 10) 
 ```
+#### Interactive tables 
+* As mentioned in the [R-Notebook documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown), the DT package allows you to create interactive tables where you can subset and search for specific entries. An example code is shown below:
+```
+# Example 
+DT::datatable(my_data, options = list(pageLength = 10))
+```
+* More information on htmlwidgets for R-Markdown can be found [here](https://www.htmlwidgets.org/showcase_datatables.html).
