@@ -1,10 +1,14 @@
 MSSL follows Hadley Wickham's guide to data visualization as described at https://r4ds.had.co.nz/data-visualisation.html. It is important that our plots are tidy, accurate, and easy to interpret. This section outlines some general rules for visualizing data, as well as some specific plot types. 
 
 ### General Rules
-* clear and easy to interpret
-* reproducible
+* MSSL strives to ensure data visualization is clear and easy to interpret for all audiences.
+* Code used to generate these plots must be reproducible.
+
 #### In ggplot2
 * example of theme()
+
+#### Further resources
+* The [ggplot2 cookbook](http://www.cookbook-r.com/Graphs/) has some very helpful resources.
 
 ### Specific Plot Types 
 
