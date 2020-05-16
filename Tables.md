@@ -1,5 +1,7 @@
 #### Overview
 * One can easily embed LaTeX tables within an R-Markdown document. LaTeX tables are useful when presenting summary statistics and regression tables. 
+
+#### Packages
 * There are a number of packages that allow for LaTeX outputs:
    * [kable (from knitr)](https://bookdown.org/yihui/rmarkdown-cookbook/kable.html) 
    * [kableExtra](https://www.rdocumentation.org/packages/kableExtra/versions/1.1.0)
@@ -24,6 +26,7 @@ my_df %>%
   kableExtra::column_spec(1:2, width = "20em") %>%
   kableExtra::kable_styling(font_size = 10) 
 ```
+
 #### Interactive tables 
 * As mentioned in the [R-Notebook documentation](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Notebooks-and-R-Markdown), the DT package allows you to create interactive tables where you can subset and search for specific entries. An example code is shown below:
 ```
