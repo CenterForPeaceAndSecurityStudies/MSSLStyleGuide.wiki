@@ -11,7 +11,7 @@
 * An example using knitr::kable and kableExtra. These packages allow you to manipulate and visualize tables in one continuous chunk: 
 ```
 my_df %>% 
-  dplyr::select(-my_var) %>%
+  dplyr::select(-my_unwanted_var) %>%
   dplyr::summarize_all(funs(round(mean(.), 2))) %>% 
   knitr::kable("latex", 
           booktabs = T, 
