@@ -51,6 +51,6 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Authorship](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Authorship) - information on authorship and collaboration. 
 
 ## Issues and Troubleshooting
-* [R Resources](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Resources)
+* [R Resources](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Resources) - extra reading for those looking to expand their R skills. 
 * [R Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Code-Troubleshooting) - examples and solutions to common R-related problems.
 * [Miscellaneous Troubleshooting](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Miscellaneous-Issues-Troubleshooting) - examples and solutions to non-coding-related issues. 
