@@ -11,3 +11,7 @@ if(my_year < 2007){
     }
 ```
 * This makes the debugging process considerably less stressful! 
+* R also has the *stopifnot* function. See the example below: 
+```
+stopifnot(1 == 1, all.equal(pi, 3.14159265), 1 < 2) # all TRUE
+```
