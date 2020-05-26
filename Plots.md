@@ -31,15 +31,18 @@ theme(panel.grid = element_blank(),
 * MSSL used this guide to create network plots of [wikidata](https://centerforpeaceandsecuritystudies.github.io/NamedEntities/07_wikidata_hierarchy.nb.html) for polities and [conflict](https://centerforpeaceandsecuritystudies.github.io/BenchmarkingWar/04_war_wikidata_hierarchy.nb.html).
 
 #### UpSet Plots
-* [UpSet guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/upset_plot_brailey.pdf) 
+* [UpSet guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/upset_plot_brailey.pdf).
 * These plots are useful when visualizing multiple columns of binary data.
 
 #### Ontologies and Dendrograms
 
-* [Basic ontology guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/ontologies.pdf)
+* [Basic ontology guide by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/ontologies.pdf).
+* These plots are useful when dealing with hierarchical datasets.
 
 #### Maps
 
 * R's [sf package](https://r-spatial.github.io/sf/articles/sf1.html) allows us to easily reproduce maps. This gives it an advantage over software like ArcGIS and Q-GIS. 
 
 #### Waffle Plots and Heatmaps
+
+* 
