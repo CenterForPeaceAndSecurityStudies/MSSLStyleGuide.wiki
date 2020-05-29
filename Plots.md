@@ -43,6 +43,6 @@ theme(panel.grid = element_blank(),
 
 * R's [sf package](https://r-spatial.github.io/sf/articles/sf1.html) allows us to easily reproduce maps. This gives it an advantage over software like ArcGIS and Q-GIS. 
 
-#### Waffle Plots and Heatmaps
+#### Waffle Plots and Heat Plots
 
-* 
+* [Waffle plots and heat plots by Thomas Brailey](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/blob/master/docs/waffle_plots.pdf)
