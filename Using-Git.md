@@ -10,3 +10,6 @@ To change the default password cache timeout, enter the following:
 ```{r}
 git config --global credential.helper 'cache --timeout=3600'
 ```
+
+#### Further reading
+* See [this](https://happygitwithr.com/) for a comprehensive guide to using Git with R. 
