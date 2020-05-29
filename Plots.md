@@ -41,7 +41,7 @@ theme(panel.grid = element_blank(),
 
 #### Maps
 
-* R's [sf package](https://r-spatial.github.io/sf/articles/sf1.html) allows us to easily reproduce maps. This gives it an advantage over software like ArcGIS and Q-GIS. 
+* R's [sf package](https://r-spatial.github.io/sf/articles/sf1.html) allows us to easily reproduce maps. This gives it an advantage over software like ArcGIS and Q-GIS. sf is also follows a tidy format, making integration with dplyr, tidyr, and ggplot2 very easy.
 
 #### Waffle Plots and Heat Plots
 
