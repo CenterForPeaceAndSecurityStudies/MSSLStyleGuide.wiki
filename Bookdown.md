@@ -1,0 +1,1 @@
+Some resources for writing manuscripts in bookdown
