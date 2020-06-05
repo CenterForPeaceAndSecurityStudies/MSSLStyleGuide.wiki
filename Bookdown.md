@@ -1,1 +1,9 @@
-Some resources for writing manuscripts in bookdown
+#### Overview 
+
+#### Packages
+
+#### Creating bibliographies
+
+#### Examples
+
+#### Further resources
