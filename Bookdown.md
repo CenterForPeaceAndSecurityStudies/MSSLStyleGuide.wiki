@@ -23,7 +23,8 @@
    * Another option is to start by writing the .Rmd files individually and then, once they are finished, save them into the Bookdown project. Then you can compile the whole project.
 
 #### Examples
-* [How to be Careful with Covid-19 Counts: A Practical Guide for Data Scientists](https://rexdouglass.github.io/How_to_be_Careful_with_Covid19_Counts/index.html)
+* [Rex Douglass](https://rexdouglass.com/)'s guide to Covid-19 data is a great example of combining Bookdown with all the packages we have mentioned in this Wiki page. 
+* Follow this link: [How to be Careful with Covid-19 Counts: A Practical Guide for Data Scientists](https://rexdouglass.github.io/How_to_be_Careful_with_Covid19_Counts/index.html)
 
 #### Further resources
 * [Bookdown GitHub](https://github.com/rstudio/bookdown-demo) - clone to your personal computer and create your own books! 
