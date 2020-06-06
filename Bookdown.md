@@ -6,15 +6,21 @@
 #### Packages
 * There are several packages that are well integrated into the Bookdown infrastructure. 
    * ```knitr::kable``` and ```kableExtra::``` allow you to integrate LaTeX and html tables with R. See [here](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Tables) for a guide on producing tables in R markdown files. 
+* Also mentioned in the tables guide, the package DT allows for interactive tables when exporting your Bookdown project to html.
 * Of course, ```ggplot2``` objects and other visualization packages can be easily formatted in .Rmd and Bookdown.
 
 #### Creating bibliographies
-* Back to ```knitr::kable``` and ```kableExtra::```. 
+* ```knitr::kable``` and ```kableExtra::``` are super useful when creating tabulated literature reviews, as these packages work well with both the Bookdown format and BibTeX. Here is the workflow for generating summary literature reviews: 
+   * In a Google Sheet/Excel Sheet, create a table that contains columns for the BibTeX citations, and other salient information (i.e. authors, exact date, datasets used, main arguments, issues with paper, relationships with other articles, summary statistics, and the like). Note that the BibTeX citation should take the format [@AuthorTitleTitleTitleYear].
+   * Read this sheet into your .Rmd file in your Bookdown project.
+   * Make any necessary adjustments using ```tidyverse```. 
+   * Use ```kable``` and ```kableExtra``` to print the table when the .Rmd is compiled.
+   * The BibTeX citations will now link to a full citation of the article in the references section of the .Rmd. 
 
 #### Possible issues
-* put prefer to use Rmarkdowns and can refresh on the chrome browser
-* with bookdown have to manually knit each chapter, sometimes have to knit index chapter first
-* Rex's flow: write each chapter as a Rmarkdown, and then turn into bookdown book
+* One of the biggest issues with the Bookdown workflow is having to manually knit each chapter. If these chapters have a lot of analysis, plots, text, citations, and so on, knitting can take a long time. This makes the task of manually tweaking aesthetics and other small changes fairly inefficient. Additionally, issues may arise if one doesn't rerun the index file in the Bookdown project prior to rerunning the whole project. Again, this makes the process of updating the project to fix minor tweaks quite frustrating.  
+   * One option is to open the knitted .Rmd file in a Google Chrome tab, and then as you save your work in R, you can refresh the Chrome tab to see updates to that particular file rather than knitting the whole thing from scratch.
+   * Another option is to start by writing the .Rmd files individually and then, once they are finished, save them into the Bookdown project. Then you can compile the whole project.
 
 #### Examples
 * [How to be Careful with Covid-19 Counts: A Practical Guide for Data Scientists](https://rexdouglass.github.io/How_to_be_Careful_with_Covid19_Counts/index.html)
