@@ -33,4 +33,5 @@ my_df %>%
 # Example 
 DT::datatable(my_data, options = list(pageLength = 10))
 ```
+* Information for DT specifically can be found [here](https://rstudio.github.io/DT/). 
 * More information on htmlwidgets for R-Markdown can be found [here](https://www.htmlwidgets.org/showcase_datatables.html).
