@@ -1,6 +1,7 @@
 #### Overview 
 * Bookdown is an R package that allows to create articles, dissertations, and books in R.
 * Bookdown's infrastructure is similar to Blogdown, so those who have made their own websites with R/Hugo/Blogdown will be familiar with the mix of .Rmd, .yml, and .html files, as well as the overall project structure. 
+   * More specifically: most of the files in the Bookdown project needn't be worried about. There is a .travis.yml, _output.yml and _bookdown.yml file, and _build.sh and _deploy.sh file, and style and toc .css files. The rest of the files in the project are optional: the .Rmds, any BibTeX files, and so on.  
 * The writing portion of Bookdown takes place in an .Rmd file, and any analysis and relevant outputs go inside an R chunk. 
 
 #### Packages
