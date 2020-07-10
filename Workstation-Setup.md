@@ -33,7 +33,7 @@ Note that "github_private" will initially be empty until you join specific proje
 
 # R and RStudio
 
-[R](https://www.r-project.org/) is a language and environment for statistical computing and graphics. It is freely available, very flexible, and make pretty plots. [Download R from the UCLA mirror](http://cran.stat.ucla.edu/) for your operating system and install it.
+[R](https://www.r-project.org/) is a language and environment for statistical computing and graphics. It is freely available, very flexible, and make pretty plots. [Download R from one of the mirrors](https://cran.r-project.org/mirrors.html) for your operating system and install it.
 
 [RStudio](https://www.rstudio.com/) is a workspace that sits on top of R and makes it easier to edit code, plot data, and share your work. When working in R you will actually open RStudio application instead of the R application. [Download the installer of the free open source version](https://www.rstudio.com/products/rstudio/download/) for your operating system and install it. 
 
