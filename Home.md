@@ -50,6 +50,7 @@ Documentation for MSSL projects should be kept in one of four places:
 * [Zotero](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Zotero) - use Zotero to manage bibliographies. 
 * [Authorship](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Authorship) - information on authorship and collaboration. 
 * [Writing in Bookdown](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Bookdown) - Bookdown can be useful for writing manuscripts; combining LaTeX and R with ease.
+* [Writing in RMarkdown](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/Writing-in_RMarkdown)
 
 ## Issues and Troubleshooting
 * [R Resources](https://github.com/CenterForPeaceAndSecurityStudies/MSSLStyleGuide/wiki/R-Resources) - extra reading for those looking to expand their R skills. 
