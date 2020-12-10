@@ -33,7 +33,7 @@ If you are setting up the package for the first time, there are a couple ways to
 
 
 
-### usethis
+### usethis method
 
 You can use the package **usethis** to make it easy.
 
