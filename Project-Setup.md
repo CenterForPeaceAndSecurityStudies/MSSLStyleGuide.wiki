@@ -16,7 +16,26 @@ For **Repository URL:** paste in the project's Git website (ex. https://github.c
 
 In most cases you will be joining a package that is already setup, so after you pull all the folders and files will already be organized for you. 
 
-If you are setting up the package for the first time, you can use the package **usethis** to make it easy.
+If you are setting up the package for the first time, there are a couple ways to set it up. The older way with the `usethis` package was preferred until it recently gave us trouble. Until we can figure it out, there is the RStudio terminal method. 
+
+### Terminal method
+
+0. Create the new package on github and get it's URL
+
+1. In RStudio without a package open, navigate to the folder you want to create the new package folder in. You can use the files subpane to navigate and then use that subpane's pulldown More -> Set As Working Director.
+
+2. Create the package with `usethis::create_package("PackageName")
+
+3. Open that new package in RStudio. 
+
+4. In the console subpane switch to the terminal tab and set the github url with the command:
+`git remote add origin _github url_`
+
+
+
+### usethis
+
+You can use the package **usethis** to make it easy.
 
 1. Create the repository on the github website. Be sure to mark it private.
 
