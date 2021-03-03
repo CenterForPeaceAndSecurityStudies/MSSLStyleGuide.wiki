@@ -12,24 +12,6 @@ You also have to [download and install the git software](https://git-scm.com/dow
 If you are using a mac, especially the Sierra or High Sierra OS, you may have to run the following from terminal for Git to work: `xcode-select --install`
 
 
-# Dropbox
-
-MSSL uses [Dropbox](https://www.dropbox.com) to share large and proprietary datasets; dropbox also helps users move between different workstations and keep them synced. 
-
-In the Dropbox folder, create a folder titled "github_private". This folder is where you will keep projects to make edits and then push to the cloud. 
-
-MSSL has a shared dropbox folder called "MSSL". This folder is mainly for data files that are proprietary or too big for github. Since this can get big, MSSL has business account named "rex". You can connect your personal dropbox account to "rex"; the two accounts will remain separate but you will be able to access both of them on all your devices.
-
-For undergrads, MSSL will create a project specific folder in the team folder ("MSSL_team") and only share that. 
-
-If you need access to "rex" and "MSSL" and haven't been invited yet, create a [MSSLStyleGuide issue](https://github.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/issues) with the label "MSSL". 
-
-When ready Dropbox should look like below with "github_private" and (probably) "MSSL" located in "Dropbox (rex)". 
-
-![Dropbox setup](https://raw.githubusercontent.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/master/paper/figure/dropbox.png)
-
-
-Note that "github_private" will initially be empty until you join specific projects.
 
 # R and RStudio
 
@@ -49,6 +31,26 @@ Rtools is a resource for building packages. You can install Rtools through R wit
 install.packages("installr")
 installr::install.Rtools()
 ```
+
+
+# Dropbox
+
+MSSL uses [Dropbox](https://www.dropbox.com) to share large and proprietary datasets; dropbox also helps users move between different workstations and keep them synced. 
+
+In the Dropbox folder, create a folder titled "github_private". This folder is where you will keep projects to make edits and then push to the cloud. 
+
+MSSL has a shared dropbox folder called "MSSL". This folder is mainly for data files that are proprietary or too big for github. Since this can get big, MSSL has business account named "rex". You can connect your personal dropbox account to "rex"; the two accounts will remain separate but you will be able to access both of them on all your devices.
+
+For undergrads, MSSL will create a project specific folder in the team folder ("MSSL_team") and only share that. 
+
+If you need access to "rex" and "MSSL" and haven't been invited yet, create a [MSSLStyleGuide issue](https://github.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/issues) with the label "MSSL". 
+
+When ready Dropbox should look like below with "github_private" and (probably) "MSSL" located in "Dropbox (rex)". 
+
+![Dropbox setup](https://raw.githubusercontent.com/centerforpeaceandsecuritystudies/MSSLStyleGuide/master/paper/figure/dropbox.png)
+
+
+Note that "github_private" will initially be empty until you join specific projects.
 
 # Latex
 
