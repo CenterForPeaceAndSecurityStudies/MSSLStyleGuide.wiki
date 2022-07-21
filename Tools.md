@@ -22,4 +22,4 @@ gsub("e", "+", haystack) # replaces pattern with replacement (global)
 * [grep](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/grep) - documentation for *grep*. This is the most commonly used package for regular expression. 
 * [RegExplain](https://www.garrickadenbuie.com/project/regexplain/) - useful resource for covering the basics of regular expressions. 
 * [rex](https://github.com/kevinushey/rex) - GitHub repository with useful regular expression templates. Rex allows you to build complex regular expressions from human readable expressions. 
-* [Terminal Tools]
+* [[Terminal Tools]]
